@@ -16,5 +16,25 @@
 #   schedule (recurring only):
 #     - { weekday: Tuesday, start: "19:00", end: "22:00", title: "Club night",
 #         every: 1 }   # every N weeks; optional `from`/`until` dates (YYYY-MM-DD)
+#   expect (recurring only): text that must still appear on the page; if any
+#           goes missing the source is flagged on the calendar as possibly changed
 
-sources: []
+sources:
+  - name: Four Corner Club
+    url: https://www.fourcorner.club/
+    type: recurring
+    area: Central
+    expect: ["Granary Square", "6pm - 9:30pm", "St. John's Square", "12pm - 3:30pm"]
+    schedule:
+      - weekday: Wednesday
+        start: "18:00"
+        end: "21:30"
+        title: "Four Corner Club – outdoor chess"
+        location: "Granary Square, King's Cross, London N1C"
+        description: "Free and for all levels. Outdoor chess meetup."
+      - weekday: Saturday
+        start: "12:00"
+        end: "15:30"
+        title: "Four Corner Club – outdoor chess"
+        location: "St John's Square, Clerkenwell, London EC1"
+        description: "Free and for all levels. Outdoor chess meetup."

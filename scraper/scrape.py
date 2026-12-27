@@ -205,7 +205,11 @@ def scrape(source: dict, today: date) -> tuple[list[dict], str]:
     host = urlparse(url).netloc.lower()
 
     if kind == "recurring":
-        fetch(url)  # confirm the page is still up; schedule comes from config
+        # Schedule comes from config; check the page still advertises it.
+        text = re.sub(r"\s+", " ", BeautifulSoup(fetch(url).text, "html.parser").get_text(" "))
+        missing = [x for x in source.get("expect", []) if x.lower() not in text.lower()]
+        if missing:
+            raise RuntimeError(f"page no longer mentions {missing} - schedule may have changed, check {url}")
         return parse_recurring(source, today), "recurring"
 
     if kind == "meetup" or (kind == "auto" and "meetup.com" in host and "/events/ical" not in url):

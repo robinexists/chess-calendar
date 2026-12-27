@@ -1,4 +1,12 @@
 {
  "updated": "2026-12-27T18:33+00:00",
- "sources": []
+ "sources": [
+  {
+   "name": "Four Corner Club",
+   "url": "https://www.fourcorner.club/",
+   "ok": true,
+   "method": "recurring",
+   "count": 51
+  }
+ ]
 }

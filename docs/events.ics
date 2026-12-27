@@ -3,4 +3,565 @@ VERSION:2.0
 PRODID:-//London Chess Calendar//EN
 X-WR-CALNAME:London Chess Sessions
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20261230T180000Z
+DTEND:20261230T213000Z
+DTSTAMP:20261227T183332Z
+UID:b5b890e25b52645d@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270102T120000Z
+DTEND:20270102T153000Z
+DTSTAMP:20261227T183332Z
+UID:c586b2342760b876@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270106T180000Z
+DTEND:20270106T213000Z
+DTSTAMP:20261227T183332Z
+UID:212b5d06f285086d@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270109T120000Z
+DTEND:20270109T153000Z
+DTSTAMP:20261227T183332Z
+UID:5d7a562a8c07bf90@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270113T180000Z
+DTEND:20270113T213000Z
+DTSTAMP:20261227T183332Z
+UID:160e26031555c4cb@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270116T120000Z
+DTEND:20270116T153000Z
+DTSTAMP:20261227T183332Z
+UID:7447131c2aa51972@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270120T180000Z
+DTEND:20270120T213000Z
+DTSTAMP:20261227T183332Z
+UID:cef62090dc61463a@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270123T120000Z
+DTEND:20270123T153000Z
+DTSTAMP:20261227T183332Z
+UID:003753bd23ecc312@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270127T180000Z
+DTEND:20270127T213000Z
+DTSTAMP:20261227T183332Z
+UID:c9ed359c18f18390@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270130T120000Z
+DTEND:20270130T153000Z
+DTSTAMP:20261227T183332Z
+UID:cc8b5ba3989ee9cf@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270203T180000Z
+DTEND:20270203T213000Z
+DTSTAMP:20261227T183332Z
+UID:d58045b5ab472d02@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270206T120000Z
+DTEND:20270206T153000Z
+DTSTAMP:20261227T183332Z
+UID:904eedfe3b04e2c8@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270210T180000Z
+DTEND:20270210T213000Z
+DTSTAMP:20261227T183332Z
+UID:9229fd8ceaee8b77@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270213T120000Z
+DTEND:20270213T153000Z
+DTSTAMP:20261227T183332Z
+UID:e4fc30bf6e39f154@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270217T180000Z
+DTEND:20270217T213000Z
+DTSTAMP:20261227T183332Z
+UID:80616a5d4179236f@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270220T120000Z
+DTEND:20270220T153000Z
+DTSTAMP:20261227T183332Z
+UID:adb3adf7bbf4ddcd@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270224T180000Z
+DTEND:20270224T213000Z
+DTSTAMP:20261227T183332Z
+UID:d4559719e3d739dc@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270227T120000Z
+DTEND:20270227T153000Z
+DTSTAMP:20261227T183332Z
+UID:436266f68cdeae1d@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270303T180000Z
+DTEND:20270303T213000Z
+DTSTAMP:20261227T183332Z
+UID:a1b7ab2a99704768@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270306T120000Z
+DTEND:20270306T153000Z
+DTSTAMP:20261227T183332Z
+UID:5025e3708bf3f648@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270310T180000Z
+DTEND:20270310T213000Z
+DTSTAMP:20261227T183332Z
+UID:12ef8526b673eea0@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270313T120000Z
+DTEND:20270313T153000Z
+DTSTAMP:20261227T183332Z
+UID:917a1ac64c519f4c@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270317T180000Z
+DTEND:20270317T213000Z
+DTSTAMP:20261227T183332Z
+UID:2b3610b6234d5d6b@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270320T120000Z
+DTEND:20270320T153000Z
+DTSTAMP:20261227T183332Z
+UID:1152b76862fd23e7@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270324T180000Z
+DTEND:20270324T213000Z
+DTSTAMP:20261227T183332Z
+UID:01b523236eb7bef7@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART:20270327T120000Z
+DTEND:20270327T153000Z
+DTSTAMP:20261227T183332Z
+UID:64174b294b3f20c9@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270331T180000
+DTEND;TZID="UTC+01:00":20270331T213000
+DTSTAMP:20261227T183332Z
+UID:9432a680d14c6680@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270403T120000
+DTEND;TZID="UTC+01:00":20270403T153000
+DTSTAMP:20261227T183332Z
+UID:9b073b41b4664e8f@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270407T180000
+DTEND;TZID="UTC+01:00":20270407T213000
+DTSTAMP:20261227T183332Z
+UID:91e0e71b6dec3410@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270410T120000
+DTEND;TZID="UTC+01:00":20270410T153000
+DTSTAMP:20261227T183332Z
+UID:9b10a249d9ec0ac8@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270414T180000
+DTEND;TZID="UTC+01:00":20270414T213000
+DTSTAMP:20261227T183332Z
+UID:250bec75be22e6be@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270417T120000
+DTEND;TZID="UTC+01:00":20270417T153000
+DTSTAMP:20261227T183332Z
+UID:ae57544a5ef6cc78@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270421T180000
+DTEND;TZID="UTC+01:00":20270421T213000
+DTSTAMP:20261227T183332Z
+UID:b2e43e529ede711f@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270424T120000
+DTEND;TZID="UTC+01:00":20270424T153000
+DTSTAMP:20261227T183332Z
+UID:2c7a2b201d914fd3@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270428T180000
+DTEND;TZID="UTC+01:00":20270428T213000
+DTSTAMP:20261227T183332Z
+UID:f519a32a3e3c839c@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270501T120000
+DTEND;TZID="UTC+01:00":20270501T153000
+DTSTAMP:20261227T183332Z
+UID:90e7d9c99f4a2197@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270505T180000
+DTEND;TZID="UTC+01:00":20270505T213000
+DTSTAMP:20261227T183332Z
+UID:72ee8134207f2cc7@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270508T120000
+DTEND;TZID="UTC+01:00":20270508T153000
+DTSTAMP:20261227T183332Z
+UID:e62b58240e36be40@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270512T180000
+DTEND;TZID="UTC+01:00":20270512T213000
+DTSTAMP:20261227T183332Z
+UID:528a60cffead1d02@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270515T120000
+DTEND;TZID="UTC+01:00":20270515T153000
+DTSTAMP:20261227T183332Z
+UID:32471a045307e61b@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270519T180000
+DTEND;TZID="UTC+01:00":20270519T213000
+DTSTAMP:20261227T183332Z
+UID:901f5c61ae43a38a@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270522T120000
+DTEND;TZID="UTC+01:00":20270522T153000
+DTSTAMP:20261227T183332Z
+UID:fe7a5871a7b41787@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270526T180000
+DTEND;TZID="UTC+01:00":20270526T213000
+DTSTAMP:20261227T183332Z
+UID:17678dc12cce6629@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270529T120000
+DTEND;TZID="UTC+01:00":20270529T153000
+DTSTAMP:20261227T183332Z
+UID:a636acbad11455d2@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270602T180000
+DTEND;TZID="UTC+01:00":20270602T213000
+DTSTAMP:20261227T183332Z
+UID:c866c174b78cb1af@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270605T120000
+DTEND;TZID="UTC+01:00":20270605T153000
+DTSTAMP:20261227T183332Z
+UID:6da4546b5d1e1459@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270609T180000
+DTEND;TZID="UTC+01:00":20270609T213000
+DTSTAMP:20261227T183332Z
+UID:dc5b5b98445ba6a3@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270612T120000
+DTEND;TZID="UTC+01:00":20270612T153000
+DTSTAMP:20261227T183332Z
+UID:1f11b1ab9d3fec83@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270616T180000
+DTEND;TZID="UTC+01:00":20270616T213000
+DTSTAMP:20261227T183332Z
+UID:ed127349d21dc72a@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270619T120000
+DTEND;TZID="UTC+01:00":20270619T153000
+DTSTAMP:20261227T183332Z
+UID:940af977f765d228@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:St John's Square\, Clerkenwell\, London EC1
+URL:https://www.fourcorner.club/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Four Corner Club – outdoor chess
+DTSTART;TZID="UTC+01:00":20270623T180000
+DTEND;TZID="UTC+01:00":20270623T213000
+DTSTAMP:20261227T183332Z
+UID:8cc75062809b49ee@london-chess-calendar
+DESCRIPTION:Free and for all levels. Outdoor chess meetup.\n\nSource: Four
+  Corner Club — https://www.fourcorner.club/
+LOCATION:Granary Square\, King's Cross\, London N1C
+URL:https://www.fourcorner.club/
+END:VEVENT
 END:VCALENDAR
