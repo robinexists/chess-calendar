@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -39,13 +40,34 @@ jobs:
         run: |
           git config user.name "chess-calendar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/events.json docs/events.ics docs/status.json
+          git add docs/events.json docs/events.ics docs/status.json scraper/watch
           if git diff --cached --quiet; then
             echo "No data changes"
           else
             git commit -m "Update events $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      - name: Open an issue for pages whose schedule changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          for s in json.load(open("docs/status.json"))["sources"]:
+              c = s.get("changed")
+              if not c:
+                  continue
+              title = f"Schedule page changed: {s['name']}"
+              open_issues = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", f'in:title "{title}"',
+                                            "--json", "title"], capture_output=True, text=True, check=True).stdout
+              if title in open_issues:
+                  continue
+              body = (f"The watched section of {s['url']} changed, so there may be new or moved sessions.\n\n"
+                      f"**Before**\n```\n{c['before']}\n```\n**Now**\n```\n{c['after']}\n```\n"
+                      f"Update `sources.yaml`, then replace `{c['snapshot']}` with the new text to close this out.")
+              subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+          PY
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -18,6 +18,9 @@
 #         every: 1 }   # every N weeks; optional `from`/`until` dates (YYYY-MM-DD)
 #   expect (recurring only): text that must still appear on the page; if any
 #           goes missing the source is flagged on the calendar as possibly changed
+#   watch (recurring only): { from: "...", to: "..." } - a section of the page to
+#           monitor. Any change (e.g. a new session) opens a GitHub issue. Once
+#           the schedule is updated, copy the new text into scraper/watch/<name>.txt
 
 sources:
   - name: Four Corner Club
@@ -25,6 +28,7 @@ sources:
     type: recurring
     area: Central
     expect: ["Granary Square", "6pm - 9:30pm", "St. John's Square", "12pm - 3:30pm"]
+    watch: { from: "Meetups Free and for all levels", to: "...your city?" }
     schedule:
       - weekday: Wednesday
         start: "18:00"

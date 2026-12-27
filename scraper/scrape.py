@@ -199,6 +199,40 @@ def parse_recurring(source: dict, today: date) -> list[dict]:
     return out
 
 
+WATCH_DIR = ROOT / "scraper" / "watch"
+
+
+def watch_section(source: dict, text: str) -> str | None:
+    w = source.get("watch")
+    if not w:
+        return None
+    i = text.find(w["from"])
+    if i < 0:
+        return f"[section start '{w['from']}' not found on page]"
+    j = text.find(w["to"], i) if w.get("to") else -1
+    return text[i: j if j > 0 else i + 2000].strip()
+
+
+def check_watch(source: dict, text: str) -> None:
+    """Compare the watched page section with the last accepted snapshot.
+
+    Snapshot lives in scraper/watch/<source>.txt. A first run creates it.
+    A difference is recorded on the source so the workflow can raise an issue;
+    edit sources.yaml and replace the snapshot with the new text to accept it.
+    """
+    section = watch_section(source, text)
+    if section is None:
+        return
+    WATCH_DIR.mkdir(parents=True, exist_ok=True)
+    snap = WATCH_DIR / (re.sub(r"[^a-z0-9]+", "-", source["name"].lower()).strip("-") + ".txt")
+    if not snap.exists():
+        snap.write_text(section + "\n")
+        return
+    accepted = snap.read_text().strip()
+    if accepted != section:
+        source["_changed"] = {"snapshot": str(snap.relative_to(ROOT)), "before": accepted, "after": section}
+
+
 def scrape(source: dict, today: date) -> tuple[list[dict], str]:
     kind = source.get("type", "auto")
     url = source["url"]
@@ -206,10 +240,14 @@ def scrape(source: dict, today: date) -> tuple[list[dict], str]:
 
     if kind == "recurring":
         # Schedule comes from config; check the page still advertises it.
-        text = re.sub(r"\s+", " ", BeautifulSoup(fetch(url).text, "html.parser").get_text(" "))
+        soup = BeautifulSoup(fetch(url).text, "html.parser")
+        for t in soup(["script", "style", "noscript"]):
+            t.decompose()
+        text = re.sub(r"\s+", " ", soup.get_text(" "))
         missing = [x for x in source.get("expect", []) if x.lower() not in text.lower()]
         if missing:
             raise RuntimeError(f"page no longer mentions {missing} - schedule may have changed, check {url}")
+        check_watch(source, text)
         return parse_recurring(source, today), "recurring"
 
     if kind == "meetup" or (kind == "auto" and "meetup.com" in host and "/events/ical" not in url):
@@ -258,6 +296,8 @@ def main() -> int:
             events, method = scrape(src, today)
             events = [e for e in events if in_window(e, today)]
             entry.update(ok=True, method=method, count=len(events))
+            if src.get("_changed"):
+                entry["changed"] = src.pop("_changed")
         except Exception as exc:  # keep going; fall back to last good data
             events = [e for e in previous.get(src["name"], []) if in_window(e, today)]
             entry.update(ok=False, error=f"{type(exc).__name__}: {exc}"[:300], count=len(events), stale=True)
@@ -265,6 +305,8 @@ def main() -> int:
         status.append(entry)
         flag = "ok " if entry["ok"] else "ERR"
         print(f"[{flag}] {src['name']}: {entry['count']} events {entry.get('method') or entry.get('error')}")
+        if entry.get("changed"):
+            print(f"      ! watched section changed on {src['url']}")
 
     unique = {e["id"]: e for e in all_events}
     events = sorted(unique.values(), key=lambda e: (e["start"], e["title"]))
