@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>London Chess Calendar</title>
+<meta name="description" content="Chess sessions, clubs and tournaments around London, updated daily.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♞</text></svg>">
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+<style>
+  :root {
+    --bg: #f6f4ef; --panel: #fff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e3e0d8;
+    --accent: #2f5d50; --accent-ink: #fff; --warn: #a4442f;
+    --fc-border-color: var(--line); --fc-today-bg-color: #efeadf;
+    --fc-button-bg-color: var(--panel); --fc-button-border-color: var(--line); --fc-button-text-color: var(--ink);
+    --fc-button-hover-bg-color: #efeadf; --fc-button-hover-border-color: var(--line);
+    --fc-button-active-bg-color: var(--accent); --fc-button-active-border-color: var(--accent);
+    --fc-page-bg-color: var(--panel); --fc-neutral-bg-color: #faf8f4; --fc-list-event-hover-bg-color: #f3f0e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161715; --panel: #1f201e; --ink: #ecebe6; --muted: #a09f99; --line: #34352f;
+      --accent: #6fb39f; --accent-ink: #10201b; --warn: #e08a73;
+      --fc-today-bg-color: #2a2b27; --fc-button-hover-bg-color: #2a2b27; --fc-neutral-bg-color: #242522;
+      --fc-list-event-hover-bg-color: #2a2b27;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { max-width: 1200px; margin: 0 auto; padding: 28px 20px 8px; display: flex; flex-wrap: wrap;
+           align-items: end; justify-content: space-between; gap: 12px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); margin: 2px 0 0; font-size: 14px; }
+  .actions a { display: inline-block; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px;
+               background: var(--panel); color: var(--ink); text-decoration: none; font-size: 14px; }
+  .actions a:hover { border-color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 8px 20px 40px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; align-items: center; }
+  .filters input[type=search] { flex: 1 1 220px; max-width: 320px; padding: 7px 10px; border-radius: 8px;
+               border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px;
+          border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; font-size: 13px; user-select: none; }
+  .chip .dot { width: 9px; height: 9px; border-radius: 50%; }
+  .chip[aria-pressed=false] { opacity: .45; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .fc .fc-toolbar-title { font-size: 19px; }
+  .fc .fc-button { font-size: 13px; text-transform: capitalize; box-shadow: none !important; }
+  .fc .fc-button-primary:not(:disabled).fc-button-active { color: var(--accent-ink); }
+  .fc-event { cursor: pointer; }
+  .fc .fc-list-event-title a { color: var(--ink); }
+  .empty { text-align: center; color: var(--muted); padding: 50px 10px; }
+  dialog { border: 1px solid var(--line); border-radius: 14px; padding: 0; max-width: 520px; width: calc(100% - 32px);
+           background: var(--panel); color: var(--ink); }
+  dialog::backdrop { background: rgba(0,0,0,.35); }
+  dialog .body { padding: 20px 22px 8px; }
+  dialog h2 { margin: 0 0 6px; font-size: 19px; }
+  dialog .meta { color: var(--muted); font-size: 14px; margin: 2px 0; }
+  dialog p.desc { white-space: pre-line; font-size: 14px; max-height: 220px; overflow: auto; }
+  dialog .foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 22px 18px; }
+  dialog .foot a, dialog .foot button { padding: 7px 14px; border-radius: 8px; font: inherit; font-size: 14px;
+           border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; text-decoration: none; }
+  dialog .foot a.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  details.status { margin-top: 18px; color: var(--muted); font-size: 13px; }
+  details.status summary { cursor: pointer; }
+  details.status li.err { color: var(--warn); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1><span>♞</span> London Chess Calendar</h1>
+    <p class="sub" id="updated">Chess sessions around London, refreshed daily from club and event pages.</p>
+  </div>
+  <div class="actions">
+    <a id="subscribe" href="events.ics" title="Add to Google Calendar, Apple Calendar or Outlook">Subscribe (.ics)</a>
+  </div>
+</header>
+<main>
+  <div class="filters" id="filters">
+    <input type="search" id="q" placeholder="Search events, venues…" aria-label="Search events">
+  </div>
+  <div class="card"><div id="calendar"></div></div>
+  <details class="status"><summary>Sources</summary><ul id="status"></ul></details>
+</main>
+
+<dialog id="dlg">
+  <div class="body">
+    <h2 id="d-title"></h2>
+    <p class="meta" id="d-when"></p>
+    <p class="meta" id="d-where"></p>
+    <p class="meta" id="d-source"></p>
+    <p class="desc" id="d-desc"></p>
+  </div>
+  <div class="foot">
+    <button id="d-close" type="button">Close</button>
+    <a id="d-link" class="primary" target="_blank" rel="noopener">Event page ↗</a>
+  </div>
+</dialog>
+
+<script>
+const PALETTE = ["#2f5d50","#b5651d","#3d5a98","#8e3b5b","#5f7d2a","#7a4fa0","#2a7f8e","#a4442f","#6b6a3a","#4d4d8f"];
+const state = { events: [], hidden: new Set(), query: "", colours: {} };
+
+const fmtDay = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
+const fmtTime = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
+
+const narrow = window.matchMedia("(max-width: 700px)").matches;
+const calendar = new FullCalendar.Calendar(document.getElementById("calendar"), {
+  initialView: narrow ? "listMonth" : "dayGridMonth",
+  timeZone: "Europe/London",
+  locale: "en-gb",
+  firstDay: 1,
+  height: "auto",
+  nowIndicator: true,
+  dayMaxEvents: 4,
+  eventTimeFormat: { hour: "2-digit", minute: "2-digit", hour12: false },
+  headerToolbar: narrow
+    ? { left: "prev,next", center: "title", right: "listMonth,dayGridMonth" }
+    : { left: "prev,next today", center: "title", right: "dayGridMonth,timeGridWeek,listMonth" },
+  buttonText: { today: "Today", month: "Month", week: "Week", list: "List" },
+  views: { listMonth: { buttonText: "List" } },
+  noEventsContent: "No chess sessions in this period.",
+  eventClick(info) { info.jsEvent.preventDefault(); openEvent(info.event.extendedProps.raw); },
+});
+calendar.render();
+
+function colourFor(source) {
+  if (state.colours[source]) return state.colours[source];
+  const i = state.sources.indexOf(source);
+  return PALETTE[(i < 0 ? 0 : i) % PALETTE.length];
+}
+
+function refresh() {
+  const q = state.query.toLowerCase();
+  calendar.removeAllEvents();
+  calendar.addEventSource(state.events
+    .filter(e => !state.hidden.has(e.source))
+    .filter(e => !q || [e.title, e.location, e.description, e.source, e.area].join(" ").toLowerCase().includes(q))
+    .map(e => ({ id: e.id, title: e.title, start: e.start, end: e.end || undefined, allDay: e.allDay,
+                 color: colourFor(e.source), extendedProps: { raw: e } })));
+}
+
+function openEvent(e) {
+  const s = new Date(e.start);
+  let when = fmtDay.format(s);
+  if (!e.allDay) when += ", " + fmtTime.format(s) + (e.end ? "–" + fmtTime.format(new Date(e.end)) : "");
+  document.getElementById("d-title").textContent = e.title;
+  document.getElementById("d-when").textContent = "🗓 " + when;
+  document.getElementById("d-where").textContent = e.location ? "📍 " + e.location : "";
+  document.getElementById("d-source").textContent = "Source: " + e.source + (e.area ? " · " + e.area : "");
+  document.getElementById("d-desc").textContent = e.description || "";
+  document.getElementById("d-link").href = e.url;
+  document.getElementById("dlg").showModal();
+}
+document.getElementById("d-close").onclick = () => document.getElementById("dlg").close();
+document.getElementById("dlg").addEventListener("click", ev => { if (ev.target.id === "dlg") ev.target.close(); });
+document.getElementById("q").addEventListener("input", ev => { state.query = ev.target.value; refresh(); });
+
+function buildFilters() {
+  const box = document.getElementById("filters");
+  for (const src of state.sources) {
+    const chip = document.createElement("button");
+    chip.className = "chip"; chip.type = "button"; chip.setAttribute("aria-pressed", "true");
+    chip.innerHTML = `<span class="dot"></span><span></span>`;
+    chip.querySelector(".dot").style.background = colourFor(src);
+    chip.lastChild.textContent = src;
+    chip.onclick = () => {
+      const on = state.hidden.has(src);
+      on ? state.hidden.delete(src) : state.hidden.add(src);
+      chip.setAttribute("aria-pressed", String(on));
+      refresh();
+    };
+    box.appendChild(chip);
+  }
+}
+
+// webcal:// link so calendar apps subscribe rather than download once
+const ics = new URL("events.ics", location.href);
+if (ics.protocol === "https:") document.getElementById("subscribe").href = "webcal://" + ics.host + ics.pathname;
+
+Promise.all([
+  fetch("events.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : { sources: [], events: [] }),
+  fetch("status.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([data, status]) => {
+  state.events = data.events || [];
+  state.sources = data.sources || [...new Set(state.events.map(e => e.source))];
+  state.colours = data.colours || {};
+  buildFilters();
+  refresh();
+  if (status) {
+    const d = new Date(status.updated);
+    document.getElementById("updated").textContent =
+      `${state.events.length} sessions from ${state.sources.length} sources · last updated ${fmtDay.format(d)} ${fmtTime.format(d)}`;
+    const ul = document.getElementById("status");
+    for (const s of status.sources) {
+      const li = document.createElement("li");
+      if (!s.ok) li.className = "err";
+      const a = document.createElement("a"); a.href = s.url; a.textContent = s.name; a.target = "_blank"; a.rel = "noopener";
+      li.append(a, ` — ${s.count} events` + (s.ok ? "" : ` (last fetch failed, showing previous data: ${s.error})`));
+      ul.appendChild(li);
+    }
+  }
+  if (!state.sources.length) document.getElementById("status").innerHTML = "<li>No sources configured yet.</li>";
+});
+</script>
+</body>
+</html>

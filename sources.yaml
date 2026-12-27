@@ -1,0 +1,20 @@
+# Chess session sources. The scraper visits every link below each day and
+# rebuilds docs/events.json + docs/events.ics from what it finds.
+#
+# Fields:
+#   name:   label shown in the calendar filter (required)
+#   url:    page or feed to read (required)
+#   type:   auto (default) | ical | meetup | jsonld | recurring
+#             auto      - detect: iCal feed, Meetup group, or schema.org Event data on the page
+#             ical      - an .ics / webcal feed
+#             meetup    - a meetup.com group URL (its public iCal feed is used)
+#             jsonld    - a page with schema.org Event markup (Eventbrite, many club sites)
+#             recurring - the page only describes a regular slot; give `schedule` below
+#   area:   optional, e.g. "Central", "North" — shown on events
+#   location: optional default venue when the source doesn't give one
+#   colour: optional hex colour for this source in the calendar
+#   schedule (recurring only):
+#     - { weekday: Tuesday, start: "19:00", end: "22:00", title: "Club night",
+#         every: 1 }   # every N weeks; optional `from`/`until` dates (YYYY-MM-DD)
+
+sources: []

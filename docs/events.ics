@@ -1,0 +1,6 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//London Chess Calendar//EN
+X-WR-CALNAME:London Chess Sessions
+X-WR-TIMEZONE:Europe/London
+END:VCALENDAR
