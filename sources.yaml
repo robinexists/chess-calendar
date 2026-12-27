@@ -32,7 +32,7 @@ sources:
     url: https://www.fourcorner.club/
     type: recurring
     area: Central
-    paused: true          # winter hiatus - change to false when sessions restart
+    paused: true
     paused_note: "On winter break"
     expect: ["Granary Square", "6pm - 9:30pm", "St. John's Square", "12pm - 3:30pm"]
     watch: { from: "Meetups Free and for all levels", to: "...your city?" }
