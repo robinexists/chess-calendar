@@ -1,10 +1,35 @@
 {
  "sources": [
   "Four Corner Club",
-  "Hammersmith Chess Club – Adult Beginners"
+  "Hammersmith Chess Club – Adult Beginners",
+  "London Women Chess Club – Social Chess"
  ],
  "colours": {},
  "events": [
+  {
+   "id": "7ba07a385c983815",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2026-12-13T13:00:00+00:00",
+   "end": "2026-12-13T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
+   "id": "64a79f4e27ae890e",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2026-12-20T13:00:00+00:00",
+   "end": "2026-12-20T17:00:00+00:00",
+   "allDay": false,
+   "location": "Suzette Garden 5 Seaforth Place, London, SW1E, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
   {
    "id": "ae1013321071bfdf",
    "title": "Adult Beginners’ Session",
@@ -46,6 +71,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "f790f97026f93202",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-01-03T13:00:00+00:00",
+   "end": "2027-01-03T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "212b5d06f285086d",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-06T18:00:00+00:00",
@@ -72,6 +109,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "063238615b30df21",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-01-10T13:00:00+00:00",
+   "end": "2027-01-10T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "160e26031555c4cb",
@@ -102,6 +151,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "96fdf98067134de7",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-01-17T13:00:00+00:00",
+   "end": "2027-01-17T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "cef62090dc61463a",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-20T18:00:00+00:00",
@@ -128,6 +189,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "af50183ef3887b97",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-01-24T13:00:00+00:00",
+   "end": "2027-01-24T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "c9ed359c18f18390",
@@ -158,6 +231,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "b7200efa6a5405e8",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-01-31T13:00:00+00:00",
+   "end": "2027-01-31T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "d58045b5ab472d02",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-03T18:00:00+00:00",
@@ -184,6 +269,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "b072fe99497d6a64",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-02-07T13:00:00+00:00",
+   "end": "2027-02-07T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "9229fd8ceaee8b77",
@@ -214,6 +311,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "904c0e70e5cd5383",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-02-14T13:00:00+00:00",
+   "end": "2027-02-14T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "80616a5d4179236f",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-17T18:00:00+00:00",
@@ -240,6 +349,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "941987db34db4a74",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-02-21T13:00:00+00:00",
+   "end": "2027-02-21T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "d4559719e3d739dc",
@@ -270,6 +391,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "0b8a4cd46cdd9b7d",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-02-28T13:00:00+00:00",
+   "end": "2027-02-28T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "a1b7ab2a99704768",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-03T18:00:00+00:00",
@@ -296,6 +429,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "de1abacd221a4ba2",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-03-07T13:00:00+00:00",
+   "end": "2027-03-07T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "12ef8526b673eea0",
@@ -326,6 +471,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "1b58898207712c45",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-03-14T13:00:00+00:00",
+   "end": "2027-03-14T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "2b3610b6234d5d6b",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-17T18:00:00+00:00",
@@ -352,6 +509,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "35f9b853e390b3fe",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-03-21T13:00:00+00:00",
+   "end": "2027-03-21T17:00:00+00:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "01b523236eb7bef7",
@@ -382,6 +551,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "a1f197e16b4d1ed0",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-03-28T13:00:00+01:00",
+   "end": "2027-03-28T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "9432a680d14c6680",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-31T18:00:00+01:00",
@@ -408,6 +589,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "b9443d19a6324833",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-04-04T13:00:00+01:00",
+   "end": "2027-04-04T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "91e0e71b6dec3410",
@@ -438,6 +631,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "c4cbf9b8eb06156d",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-04-11T13:00:00+01:00",
+   "end": "2027-04-11T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "250bec75be22e6be",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-14T18:00:00+01:00",
@@ -464,6 +669,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "9194383d5629274b",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-04-18T13:00:00+01:00",
+   "end": "2027-04-18T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "b2e43e529ede711f",
@@ -494,6 +711,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "c82555734a783625",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-04-25T13:00:00+01:00",
+   "end": "2027-04-25T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "f519a32a3e3c839c",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-28T18:00:00+01:00",
@@ -520,6 +749,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "de818f14515a016d",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-05-02T13:00:00+01:00",
+   "end": "2027-05-02T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "72ee8134207f2cc7",
@@ -550,6 +791,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "81b7e9d79a552428",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-05-09T13:00:00+01:00",
+   "end": "2027-05-09T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "528a60cffead1d02",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-12T18:00:00+01:00",
@@ -576,6 +829,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "c381a5aefc4ad774",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-05-16T13:00:00+01:00",
+   "end": "2027-05-16T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "901f5c61ae43a38a",
@@ -606,6 +871,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "0f7a9f2b1b3d4045",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-05-23T13:00:00+01:00",
+   "end": "2027-05-23T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "17678dc12cce6629",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-26T18:00:00+01:00",
@@ -632,6 +909,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "085ae64db1c96ce0",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-05-30T13:00:00+01:00",
+   "end": "2027-05-30T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "c866c174b78cb1af",
@@ -662,6 +951,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "85e666c99ada32af",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-06-06T13:00:00+01:00",
+   "end": "2027-06-06T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "dc5b5b98445ba6a3",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-06-09T18:00:00+01:00",
@@ -690,6 +991,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "9c607cc9e1ec85e3",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-06-13T13:00:00+01:00",
+   "end": "2027-06-13T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
+  },
+  {
    "id": "ed127349d21dc72a",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-06-16T18:00:00+01:00",
@@ -716,6 +1029,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "100d8f6a7cd8f956",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-06-20T13:00:00+01:00",
+   "end": "2027-06-20T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central"
   },
   {
    "id": "8cc75062809b49ee",

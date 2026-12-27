@@ -55,3 +55,9 @@ sources:
     area: West
     include: "adult beginners"
     location: "The MindSports Centre, Hammersmith"
+
+  - name: London Women Chess Club – Social Chess
+    url: "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics"
+    type: ical
+    area: Central
+    include: "social"

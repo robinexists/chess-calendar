@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:37+00:00",
+ "updated": "2026-12-27T18:38+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -16,6 +16,14 @@
    "ok": true,
    "method": "ical",
    "count": 1
+  },
+  {
+   "name": "London Women Chess Club – Social Chess",
+   "url": "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics",
+   "paused": false,
+   "ok": true,
+   "method": "ical",
+   "count": 27
   }
  ]
 }
