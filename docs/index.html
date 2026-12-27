@@ -58,7 +58,7 @@
   dialog h2 { margin: 0 0 6px; font-size: 19px; }
   dialog .meta { color: var(--muted); font-size: 14px; margin: 2px 0; }
   dialog p.desc { white-space: pre-line; font-size: 14px; max-height: 220px; overflow: auto; }
-  dialog .foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 22px 18px; }
+  dialog .foot { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 12px 22px 18px; }
   dialog .foot a, dialog .foot button { padding: 7px 14px; border-radius: 8px; font: inherit; font-size: 14px;
            border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; text-decoration: none; }
   dialog .foot a.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
@@ -103,6 +103,8 @@
   </div>
   <div class="foot">
     <button id="d-close" type="button">Close</button>
+    <button id="d-ics" type="button" title="Download an .ics file to open in desktop Outlook or any calendar app">Download .ics</button>
+    <a id="d-outlook" target="_blank" rel="noopener" title="Opens a new Outlook event with the details filled in">Add to Outlook</a>
     <a id="d-link" class="primary" target="_blank" rel="noopener">Event page ↗</a>
   </div>
 </dialog>
@@ -164,7 +166,35 @@ function openEvent(e) {
   document.getElementById("d-source").textContent = "Source: " + e.source + (e.area ? " · " + e.area : "");
   document.getElementById("d-desc").textContent = e.description || "";
   document.getElementById("d-link").href = e.url;
+  document.getElementById("d-outlook").href = outlookLink(e);
+  document.getElementById("d-ics").onclick = () => downloadIcs(e);
   document.getElementById("dlg").showModal();
+}
+function endOf(e) {
+  if (e.end) return e.end;
+  if (e.allDay) { const d = new Date(e.start); d.setDate(d.getDate() + 1); return d.toISOString().slice(0, 10); }
+  return new Date(new Date(e.start).getTime() + 2 * 3600e3).toISOString();
+}
+function eventBody(e) { return [e.description, "", "Details: " + e.url, "From the London Chess Calendar"].join("\n").trim(); }
+function outlookLink(e) {
+  const p = new URLSearchParams({ path: "/calendar/action/compose", rru: "addevent", subject: e.title,
+    startdt: e.start, enddt: endOf(e), location: e.location || "", body: eventBody(e) });
+  if (e.allDay) p.set("allday", "true");
+  return "https://outlook.office.com/calendar/0/deeplink/compose?" + p.toString();
+}
+function downloadIcs(e) {
+  const esc = v => String(v || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/([,;])/g, "\\$1");
+  const stamp = v => e.allDay ? ";VALUE=DATE:" + v.slice(0, 10).replace(/-/g, "")
+                              : ":" + new Date(v).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//London Chess Calendar//EN", "BEGIN:VEVENT",
+    "UID:" + e.id + "@london-chess-calendar", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""),
+    "DTSTART" + stamp(e.start), "DTEND" + stamp(endOf(e)), "SUMMARY:" + esc(e.title),
+    "LOCATION:" + esc(e.location), "URL:" + e.url, "DESCRIPTION:" + esc(eventBody(e)),
+    "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = e.title.replace(/[^\w\- ]+/g, "").trim().slice(0, 60) + ".ics";
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 document.getElementById("d-close").onclick = () => document.getElementById("dlg").close();
 document.getElementById("dlg").addEventListener("click", ev => { if (ev.target.id === "dlg") ev.target.close(); });

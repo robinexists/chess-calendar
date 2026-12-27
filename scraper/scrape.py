@@ -79,7 +79,7 @@ def make_event(source: dict, title, start, end=None, location=None, url=None, de
         "end": end_iso,
         "allDay": all_day,
         "location": clean_text(location, 300) or source.get("location", ""),
-        "url": url or source["url"],
+        "url": url or source.get("link") or source["url"],
         "description": clean_text(description),
         "source": source["name"],
         "area": source.get("area", ""),

@@ -13,6 +13,7 @@
 #   area:   optional, e.g. "Central", "North" — shown on events
 #   location: optional default venue when the source doesn't give one
 #   colour: optional hex colour for this source in the calendar
+#   link:   optional page to send people to when an event has no link of its own
 #   include: optional regex; only events whose title matches are kept
 #   paused: true to show this source's events greyed out (e.g. a winter break)
 #           and leave them out of the .ics feed. Set to false or delete to resume.
@@ -51,6 +52,7 @@ sources:
 
   - name: Hammersmith Chess Club – Adult Beginners
     url: "https://hammerchess.co.uk/?post_type=tribe_events&ical=1&eventDisplay=list"
+    link: https://hammerchess.co.uk/events/
     type: ical
     area: West
     include: "adult beginners"
@@ -58,6 +60,7 @@ sources:
 
   - name: London Women Chess Club – Social Chess
     url: "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics"
+    link: https://londonwomenchess.org.uk/events
     type: ical
     area: Central
     include: "social"
