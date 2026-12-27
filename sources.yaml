@@ -64,3 +64,8 @@ sources:
     type: ical
     area: Central
     include: "social"
+
+  - name: SET Social – Peckham Chess Club
+    url: https://setspace.uk/series/peckham-chess-club/
+    type: jsonld
+    area: South

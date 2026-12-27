@@ -2,7 +2,8 @@
  "sources": [
   "Four Corner Club",
   "Hammersmith Chess Club – Adult Beginners",
-  "London Women Chess Club – Social Chess"
+  "London Women Chess Club – Social Chess",
+  "SET Social – Peckham Chess Club"
  ],
  "colours": {},
  "events": [
@@ -57,6 +58,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "d76df53183409f2b",
+   "title": "Peckham Chess Club",
+   "start": "2026-12-30T18:00:00+00:00",
+   "end": "2026-12-30T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "c586b2342760b876",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-02T12:00:00+00:00",
@@ -95,6 +108,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "38c946623bb3a26e",
+   "title": "Peckham Chess Club",
+   "start": "2027-01-06T18:00:00+00:00",
+   "end": "2027-01-06T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-01-06/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "5d7a562a8c07bf90",
@@ -137,6 +162,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "571a519759872570",
+   "title": "Peckham Chess Club",
+   "start": "2027-01-13T18:00:00+00:00",
+   "end": "2027-01-13T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-01-13/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "7447131c2aa51972",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-16T12:00:00+00:00",
@@ -175,6 +212,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "d839193129ac6c9b",
+   "title": "Peckham Chess Club",
+   "start": "2027-01-20T18:00:00+00:00",
+   "end": "2027-01-20T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-01-20/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "003753bd23ecc312",
@@ -217,6 +266,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "db79cb430b12f330",
+   "title": "Peckham Chess Club",
+   "start": "2027-01-27T18:00:00+00:00",
+   "end": "2027-01-27T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-01-27/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "cc8b5ba3989ee9cf",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-30T12:00:00+00:00",
@@ -255,6 +316,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "512774bd2852f9b7",
+   "title": "Peckham Chess Club",
+   "start": "2027-02-03T18:00:00+00:00",
+   "end": "2027-02-03T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-02-03/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "904eedfe3b04e2c8",
@@ -297,6 +370,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "88908558c351ea89",
+   "title": "Peckham Chess Club",
+   "start": "2027-02-10T18:00:00+00:00",
+   "end": "2027-02-10T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-02-10/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "e4fc30bf6e39f154",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-13T12:00:00+00:00",
@@ -335,6 +420,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "567c028464aa9713",
+   "title": "Peckham Chess Club",
+   "start": "2027-02-17T18:00:00+00:00",
+   "end": "2027-02-17T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-02-17/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "adb3adf7bbf4ddcd",
@@ -377,6 +474,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "8e40e9cf1922b4f2",
+   "title": "Peckham Chess Club",
+   "start": "2027-02-24T18:00:00+00:00",
+   "end": "2027-02-24T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-02-24/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "436266f68cdeae1d",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-27T12:00:00+00:00",
@@ -415,6 +524,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "cee98bc37299957d",
+   "title": "Peckham Chess Club",
+   "start": "2027-03-03T18:00:00+00:00",
+   "end": "2027-03-03T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-03-03/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "5025e3708bf3f648",
@@ -457,6 +578,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "107782e71604d6fd",
+   "title": "Peckham Chess Club",
+   "start": "2027-03-10T18:00:00+00:00",
+   "end": "2027-03-10T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-03-10/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "917a1ac64c519f4c",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-13T12:00:00+00:00",
@@ -495,6 +628,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "058c14ede6100e2c",
+   "title": "Peckham Chess Club",
+   "start": "2027-03-17T18:00:00+00:00",
+   "end": "2027-03-17T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-03-17/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "1152b76862fd23e7",
@@ -537,6 +682,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "889e70239aa0a964",
+   "title": "Peckham Chess Club",
+   "start": "2027-03-24T18:00:00+00:00",
+   "end": "2027-03-24T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-03-24/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "64174b294b3f20c9",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-27T12:00:00+00:00",
@@ -575,6 +732,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "d02dc8912ef3f307",
+   "title": "Peckham Chess Club",
+   "start": "2027-03-31T18:00:00+01:00",
+   "end": "2027-03-31T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-03-31/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "9b073b41b4664e8f",
@@ -617,6 +786,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "039c82febb782ddf",
+   "title": "Peckham Chess Club",
+   "start": "2027-04-07T18:00:00+01:00",
+   "end": "2027-04-07T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-04-07/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "9b10a249d9ec0ac8",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-10T12:00:00+01:00",
@@ -655,6 +836,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "fe318653f54f059a",
+   "title": "Peckham Chess Club",
+   "start": "2027-04-14T18:00:00+01:00",
+   "end": "2027-04-14T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-04-14/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "ae57544a5ef6cc78",
@@ -697,6 +890,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "1e443d4568be1b2c",
+   "title": "Peckham Chess Club",
+   "start": "2027-04-21T18:00:00+01:00",
+   "end": "2027-04-21T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-04-21/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "2c7a2b201d914fd3",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-24T12:00:00+01:00",
@@ -735,6 +940,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "7cd9376cd5ec19d0",
+   "title": "Peckham Chess Club",
+   "start": "2027-04-28T18:00:00+01:00",
+   "end": "2027-04-28T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-04-28/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "90e7d9c99f4a2197",
@@ -777,6 +994,18 @@
    "pausedNote": "On winter break"
   },
   {
+   "id": "bf0e3a928e726d8e",
+   "title": "Peckham Chess Club",
+   "start": "2027-05-05T18:00:00+01:00",
+   "end": "2027-05-05T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-05-05/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
+  },
+  {
    "id": "e62b58240e36be40",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-08T12:00:00+01:00",
@@ -815,6 +1044,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "be4bcae84040fcfd",
+   "title": "Peckham Chess Club",
+   "start": "2027-05-12T18:00:00+01:00",
+   "end": "2027-05-12T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-05-12/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South"
   },
   {
    "id": "32471a045307e61b",
