@@ -1,0 +1,43 @@
+name: Pause or resume a source
+
+# Run from the Actions tab: "Pause or resume a source" > Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Source name, exactly as it appears in the calendar filter
+        required: true
+        default: Four Corner Club
+      action:
+        description: Pause greys its sessions out; resume shows them normally
+        type: choice
+        options: [resume, pause]
+        default: resume
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update sources.yaml
+        env:
+          SOURCE: ${{ inputs.source }}
+          ACTION: ${{ inputs.action }}
+        run: python3 scraper/set_paused.py "$SOURCE" "$ACTION"
+      - name: Commit and refresh the calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE: ${{ inputs.source }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          git config user.name "chess-calendar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.yaml
+          if git diff --cached --quiet; then echo "Already set"; exit 0; fi
+          git commit -m "${ACTION^} $SOURCE"
+          git push
+          gh workflow run update.yml --ref main

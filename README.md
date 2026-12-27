@@ -35,3 +35,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scraper/scrape.py
 cd docs && python3 -m http.server 8000
 ```
+
+## Pausing a source (e.g. a winter break)
+
+Paused sources show greyed out on the calendar and are left out of the .ics feed.
+On GitHub go to **Actions → Pause or resume a source → Run workflow**, enter the source name and pick
+`pause` or `resume`. The calendar republishes within a couple of minutes.
