@@ -10,6 +10,7 @@
 #             meetup    - a meetup.com group URL (its public iCal feed is used)
 #             jsonld    - a page with schema.org Event markup (Eventbrite event pages, many club sites)
 #             eventbrite - an Eventbrite organiser page (eventbrite.co.uk/o/...)
+#             designmynight - a DesignMyNight event page (day/time read from the page text)
 #             recurring - the page only describes a regular slot; give `schedule` below
 #   area:   optional, e.g. "Central", "North" — shown on events
 #   location: optional default venue when the source doesn't give one
@@ -74,4 +75,24 @@ sources:
   - name: London Chess Club (Eventbrite)
     url: https://www.eventbrite.co.uk/o/london-chess-club-44051435533
     type: eventbrite
+    area: South
+
+  - name: Duke of Kent – Tuesday Night Chess (Ealing)
+    url: https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club
+    type: designmynight
+    area: West
+
+  - name: ChessBox (Stratford)
+    url: https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford
+    type: designmynight
+    area: East
+
+  - name: RNB Chess Club @ The Roxy
+    url: https://www.designmynight.com/london/bars/west-end/the-roxy/rnb-chess-club-the-roxy
+    type: designmynight
+    area: Central
+
+  - name: The Plough – Chess Club (Dulwich)
+    url: https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club
+    type: designmynight
     area: South

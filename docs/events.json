@@ -4,7 +4,11 @@
   "Hammersmith Chess Club – Adult Beginners",
   "London Women Chess Club – Social Chess",
   "SET Social – Peckham Chess Club",
-  "London Chess Club (Eventbrite)"
+  "London Chess Club (Eventbrite)",
+  "Duke of Kent – Tuesday Night Chess (Ealing)",
+  "ChessBox (Stratford)",
+  "RNB Chess Club @ The Roxy",
+  "The Plough – Chess Club (Dulwich)"
  ],
  "colours": {},
  "events": [
@@ -42,6 +46,42 @@
    "url": "https://hammerchess.co.uk/event/adult-beginners-session-38/",
    "description": "Games and coaching for adults who are relatively inexperienced at chess, looking to play others of a similar level over the board, and improve their chess. Suitable for adults new to chess, up to ~900 chess.com / lichess rapid/daily. If you don’t know how the pieces move, you’re very welcome – please do let our coach Jenny know in advance so we can make sure we can meet your needs.",
    "source": "Hammersmith Chess Club – Adult Beginners",
+   "area": "West"
+  },
+  {
+   "id": "eebf4770e32c9f7f",
+   "title": "CHESS CLUB",
+   "start": "2026-12-28T19:00:00+00:00",
+   "end": "2026-12-28T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "f1ffb56ab88ca268",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2026-12-29T18:00:00+00:00",
+   "end": "2026-12-29T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "9f6b31330ad0b295",
+   "title": "Tuesday Night Chess Club",
+   "start": "2026-12-29T19:30:00+00:00",
+   "end": "2026-12-29T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
    "area": "West"
   },
   {
@@ -95,6 +135,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "f598df56a0907a7e",
+   "title": "CHESS CLUB",
+   "start": "2027-01-04T19:00:00+00:00",
+   "end": "2027-01-04T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "f0ea510e3aab0caf",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-01-05T18:00:00+00:00",
+   "end": "2027-01-05T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "4a9c21644867125f",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-01-05T19:30:00+00:00",
+   "end": "2027-01-05T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "212b5d06f285086d",
@@ -161,6 +237,42 @@
    "area": "Central"
   },
   {
+   "id": "45b2c79c3dcc1fb6",
+   "title": "CHESS CLUB",
+   "start": "2027-01-11T19:00:00+00:00",
+   "end": "2027-01-11T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "136e9649cdc78053",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-01-12T18:00:00+00:00",
+   "end": "2027-01-12T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "aa12f5bfbdd8e5ec",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-01-12T19:30:00+00:00",
+   "end": "2027-01-12T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "160e26031555c4cb",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-13T18:00:00+00:00",
@@ -211,6 +323,54 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "45d693f66cbf29a7",
+   "title": "CHESS CLUB",
+   "start": "2027-01-18T19:00:00+00:00",
+   "end": "2027-01-18T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "cdbc694dbb548263",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-01-19T18:00:00+00:00",
+   "end": "2027-01-19T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "1ab362511f790f33",
+   "title": "RNB Chess Club @ The Roxy",
+   "start": "2027-01-19T19:00:00+00:00",
+   "end": "2027-01-19T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Roxy, 3-5, Rathbone Place, Soho, W1T 1HJ",
+   "url": "https://www.designmynight.com/london/bars/west-end/the-roxy/rnb-chess-club-the-roxy",
+   "description": "Good music, good vibes, good moves. Join us on the last Tuesday of every month at The Roxy, Tottenham Court Road for a night of R&B, contemporary pop, Afrobeats, and chess. Free entry — just follow The R&B Chess Club to get in. 10 tables, all levels, everyone welcome.",
+   "source": "RNB Chess Club @ The Roxy",
+   "area": "Central"
+  },
+  {
+   "id": "4386c29fe796445a",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-01-19T19:30:00+00:00",
+   "end": "2027-01-19T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "cef62090dc61463a",
@@ -265,6 +425,42 @@
    "area": "Central"
   },
   {
+   "id": "9b34cd9d470a5166",
+   "title": "CHESS CLUB",
+   "start": "2027-01-25T19:00:00+00:00",
+   "end": "2027-01-25T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "dcdd25b18c40ab68",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-01-26T18:00:00+00:00",
+   "end": "2027-01-26T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "02ed9c60e51bd5f7",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-01-26T19:30:00+00:00",
+   "end": "2027-01-26T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "c9ed359c18f18390",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-27T18:00:00+00:00",
@@ -315,6 +511,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "64ae3d6a4ed8ae40",
+   "title": "CHESS CLUB",
+   "start": "2027-02-01T19:00:00+00:00",
+   "end": "2027-02-01T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "d8d05b9fe43bbedf",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-02-02T18:00:00+00:00",
+   "end": "2027-02-02T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "33b472877cdc7de7",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-02-02T19:30:00+00:00",
+   "end": "2027-02-02T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "d58045b5ab472d02",
@@ -369,6 +601,42 @@
    "area": "Central"
   },
   {
+   "id": "f0171c18d68c5257",
+   "title": "CHESS CLUB",
+   "start": "2027-02-08T19:00:00+00:00",
+   "end": "2027-02-08T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "065e66c42979cde4",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-02-09T18:00:00+00:00",
+   "end": "2027-02-09T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "527800a87ddf90ba",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-02-09T19:30:00+00:00",
+   "end": "2027-02-09T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "9229fd8ceaee8b77",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-10T18:00:00+00:00",
@@ -419,6 +687,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "43026257140e2633",
+   "title": "CHESS CLUB",
+   "start": "2027-02-15T19:00:00+00:00",
+   "end": "2027-02-15T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "71ef36c92a3eb596",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-02-16T18:00:00+00:00",
+   "end": "2027-02-16T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "0969676f3b5eb30a",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-02-16T19:30:00+00:00",
+   "end": "2027-02-16T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "80616a5d4179236f",
@@ -473,6 +777,42 @@
    "area": "Central"
   },
   {
+   "id": "0e20af5d6314fd01",
+   "title": "CHESS CLUB",
+   "start": "2027-02-22T19:00:00+00:00",
+   "end": "2027-02-22T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "958c5eec37c1ab08",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-02-23T18:00:00+00:00",
+   "end": "2027-02-23T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "0a9645be866589f5",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-02-23T19:30:00+00:00",
+   "end": "2027-02-23T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "d4559719e3d739dc",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-02-24T18:00:00+00:00",
@@ -523,6 +863,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "beb93ef34b29e7cf",
+   "title": "CHESS CLUB",
+   "start": "2027-03-01T19:00:00+00:00",
+   "end": "2027-03-01T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "02409a471a008853",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-03-02T18:00:00+00:00",
+   "end": "2027-03-02T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "f3ca6e04b00e43d3",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-03-02T19:30:00+00:00",
+   "end": "2027-03-02T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "a1b7ab2a99704768",
@@ -577,6 +953,42 @@
    "area": "Central"
   },
   {
+   "id": "d8e2b8dfbf1bcbe2",
+   "title": "CHESS CLUB",
+   "start": "2027-03-08T19:00:00+00:00",
+   "end": "2027-03-08T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "75ad1cfc9fd6bf78",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-03-09T18:00:00+00:00",
+   "end": "2027-03-09T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "4761508605b2a80c",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-03-09T19:30:00+00:00",
+   "end": "2027-03-09T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "12ef8526b673eea0",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-10T18:00:00+00:00",
@@ -627,6 +1039,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "6a25542237b0894a",
+   "title": "CHESS CLUB",
+   "start": "2027-03-15T19:00:00+00:00",
+   "end": "2027-03-15T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "f116d054d8ec5cc7",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-03-16T18:00:00+00:00",
+   "end": "2027-03-16T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "860254be4b90e8ad",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-03-16T19:30:00+00:00",
+   "end": "2027-03-16T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "2b3610b6234d5d6b",
@@ -681,6 +1129,42 @@
    "area": "Central"
   },
   {
+   "id": "132207ddf2790fea",
+   "title": "CHESS CLUB",
+   "start": "2027-03-22T19:00:00+00:00",
+   "end": "2027-03-22T22:00:00+00:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "4811d06e2b647e1a",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-03-23T18:00:00+00:00",
+   "end": "2027-03-23T23:30:00+00:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "5f4f16649bf21e60",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-03-23T19:30:00+00:00",
+   "end": "2027-03-23T23:00:00+00:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "01b523236eb7bef7",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-03-24T18:00:00+00:00",
@@ -731,6 +1215,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "24aedb8ede6b786b",
+   "title": "CHESS CLUB",
+   "start": "2027-03-29T19:00:00+01:00",
+   "end": "2027-03-29T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "9ca8a74a73feb414",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-03-30T18:00:00+01:00",
+   "end": "2027-03-30T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "d5da6eaeb0bc0dd5",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-03-30T19:30:00+01:00",
+   "end": "2027-03-30T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "9432a680d14c6680",
@@ -785,6 +1305,42 @@
    "area": "Central"
   },
   {
+   "id": "611a967963114ea5",
+   "title": "CHESS CLUB",
+   "start": "2027-04-05T19:00:00+01:00",
+   "end": "2027-04-05T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "85d7ba40c8a3187f",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-04-06T18:00:00+01:00",
+   "end": "2027-04-06T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "6ee071aa69abec3a",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-04-06T19:30:00+01:00",
+   "end": "2027-04-06T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "91e0e71b6dec3410",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-07T18:00:00+01:00",
@@ -835,6 +1391,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "57130587699b17ce",
+   "title": "CHESS CLUB",
+   "start": "2027-04-12T19:00:00+01:00",
+   "end": "2027-04-12T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "4211496345a2c6d6",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-04-13T18:00:00+01:00",
+   "end": "2027-04-13T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "61a0d1891bd09f96",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-04-13T19:30:00+01:00",
+   "end": "2027-04-13T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "250bec75be22e6be",
@@ -889,6 +1481,42 @@
    "area": "Central"
   },
   {
+   "id": "81c340f55a922ade",
+   "title": "CHESS CLUB",
+   "start": "2027-04-19T19:00:00+01:00",
+   "end": "2027-04-19T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "8b664b3875bd8ead",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-04-20T18:00:00+01:00",
+   "end": "2027-04-20T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "abb99741547ecbce",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-04-20T19:30:00+01:00",
+   "end": "2027-04-20T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "b2e43e529ede711f",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-04-21T18:00:00+01:00",
@@ -939,6 +1567,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "90de7a831a611268",
+   "title": "CHESS CLUB",
+   "start": "2027-04-26T19:00:00+01:00",
+   "end": "2027-04-26T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "aa8710b7d8a39a6c",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-04-27T18:00:00+01:00",
+   "end": "2027-04-27T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "338ba4983c703b70",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-04-27T19:30:00+01:00",
+   "end": "2027-04-27T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "f519a32a3e3c839c",
@@ -993,6 +1657,42 @@
    "area": "Central"
   },
   {
+   "id": "2d8eb6e905831535",
+   "title": "CHESS CLUB",
+   "start": "2027-05-03T19:00:00+01:00",
+   "end": "2027-05-03T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "da3a1642ef0664f7",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-05-04T18:00:00+01:00",
+   "end": "2027-05-04T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "8b380468ea20cd8f",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-05-04T19:30:00+01:00",
+   "end": "2027-05-04T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "72ee8134207f2cc7",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-05T18:00:00+01:00",
@@ -1043,6 +1743,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "8ba07dac60e93953",
+   "title": "CHESS CLUB",
+   "start": "2027-05-10T19:00:00+01:00",
+   "end": "2027-05-10T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "b88b598db367e0e4",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-05-11T18:00:00+01:00",
+   "end": "2027-05-11T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "27bae7fe409f9855",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-05-11T19:30:00+01:00",
+   "end": "2027-05-11T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "528a60cffead1d02",
@@ -1097,6 +1833,42 @@
    "area": "Central"
   },
   {
+   "id": "93dda6056e6b68b5",
+   "title": "CHESS CLUB",
+   "start": "2027-05-17T19:00:00+01:00",
+   "end": "2027-05-17T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "2c6ed6238d0b481f",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-05-18T18:00:00+01:00",
+   "end": "2027-05-18T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "4f03af7589ba9374",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-05-18T19:30:00+01:00",
+   "end": "2027-05-18T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "901f5c61ae43a38a",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-19T18:00:00+01:00",
@@ -1135,6 +1907,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "08ba6234480f49d9",
+   "title": "CHESS CLUB",
+   "start": "2027-05-24T19:00:00+01:00",
+   "end": "2027-05-24T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "1f41e1f55afd452f",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-05-25T18:00:00+01:00",
+   "end": "2027-05-25T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "a2db58539023e764",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-05-25T19:30:00+01:00",
+   "end": "2027-05-25T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "17678dc12cce6629",
@@ -1177,6 +1985,42 @@
    "area": "Central"
   },
   {
+   "id": "2e4933196dffd718",
+   "title": "CHESS CLUB",
+   "start": "2027-05-31T19:00:00+01:00",
+   "end": "2027-05-31T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "6dc9d8618ff67a8d",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-06-01T18:00:00+01:00",
+   "end": "2027-06-01T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "49797404fe0a000f",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-06-01T19:30:00+01:00",
+   "end": "2027-06-01T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "c866c174b78cb1af",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-06-02T18:00:00+01:00",
@@ -1215,6 +2059,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "2456cd342736c406",
+   "title": "CHESS CLUB",
+   "start": "2027-06-07T19:00:00+01:00",
+   "end": "2027-06-07T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "9380ec69aa8b2b1e",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-06-08T18:00:00+01:00",
+   "end": "2027-06-08T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "27c7695b909f70b0",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-06-08T19:30:00+01:00",
+   "end": "2027-06-08T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "dc5b5b98445ba6a3",
@@ -1257,6 +2137,42 @@
    "area": "Central"
   },
   {
+   "id": "860a47bab1421473",
+   "title": "CHESS CLUB",
+   "start": "2027-06-14T19:00:00+01:00",
+   "end": "2027-06-14T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "383f827f452eacf8",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-06-15T18:00:00+01:00",
+   "end": "2027-06-15T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "5b3bb6740251350f",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-06-15T19:30:00+01:00",
+   "end": "2027-06-15T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
+  },
+  {
    "id": "ed127349d21dc72a",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-06-16T18:00:00+01:00",
@@ -1295,6 +2211,42 @@
    "description": "",
    "source": "London Women Chess Club – Social Chess",
    "area": "Central"
+  },
+  {
+   "id": "499554fe77384bd7",
+   "title": "CHESS CLUB",
+   "start": "2027-06-21T19:00:00+01:00",
+   "end": "2027-06-21T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South"
+  },
+  {
+   "id": "20c3d1536dfb102f",
+   "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
+   "start": "2027-06-22T18:00:00+01:00",
+   "end": "2027-06-22T23:30:00+01:00",
+   "allDay": false,
+   "location": "Snoozebox Olympic Park, Snoozebox Olympic Park, Pudding Mill Lane, E15 2NQ",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
+   "source": "ChessBox (Stratford)",
+   "area": "East"
+  },
+  {
+   "id": "e2bf5294a4572805",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-06-22T19:30:00+01:00",
+   "end": "2027-06-22T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West"
   },
   {
    "id": "8cc75062809b49ee",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:57+00:00",
+ "updated": "2026-12-27T18:59+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -40,6 +40,38 @@
    "ok": true,
    "method": "eventbrite-organiser",
    "count": 1
+  },
+  {
+   "name": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "paused": false,
+   "ok": true,
+   "method": "designmynight",
+   "count": 26
+  },
+  {
+   "name": "ChessBox (Stratford)",
+   "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
+   "paused": false,
+   "ok": true,
+   "method": "designmynight",
+   "count": 26
+  },
+  {
+   "name": "RNB Chess Club @ The Roxy",
+   "url": "https://www.designmynight.com/london/bars/west-end/the-roxy/rnb-chess-club-the-roxy",
+   "paused": false,
+   "ok": true,
+   "method": "designmynight",
+   "count": 1
+  },
+  {
+   "name": "The Plough – Chess Club (Dulwich)",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "paused": false,
+   "ok": true,
+   "method": "designmynight",
+   "count": 26
   }
  ]
 }

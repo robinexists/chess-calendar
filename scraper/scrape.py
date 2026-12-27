@@ -269,6 +269,38 @@ def parse_eventbrite_organiser(source: dict, page: str) -> list[dict]:
     return out
 
 
+DAY = r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)"
+
+
+def parse_designmynight(source: dict, page: str, today: date) -> list[dict]:
+    """DesignMyNight event pages: schedule is in the text ("Every Tuesday 19:30 - 23:00" or
+    "Tuesday 19th January 2027 19:00 - 22:00"); its JSON-LD times are unreliable, so only
+    name/venue/link come from there."""
+    meta = parse_jsonld(source, page, today)
+    base = meta[0] if meta else {"title": source["name"], "location": "", "url": source["url"], "description": ""}
+    soup = BeautifulSoup(page, "html.parser")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    text = re.sub(r"\s+", " ", soup.get_text(" "))
+    m = re.search(rf"Every {DAY} (\d\d:\d\d) - (\d\d:\d\d)", text)
+    if m:
+        slot = {"weekday": m.group(1), "start": m.group(2), "end": m.group(3), "title": base["title"],
+                "location": base["location"], "description": base["description"]}
+        events = parse_recurring({**source, "schedule": [slot]}, today)
+        for e in events:
+            e["url"] = base["url"]
+        return events
+    out = []
+    for m in re.finditer(rf"{DAY} (\d{{1,2}})(?:st|nd|rd|th)? ([A-Z][a-z]+) (\d{{4}}) (\d\d:\d\d) - (\d\d:\d\d)", text):
+        d = datetime.strptime(f"{m.group(2)} {m.group(3)} {m.group(4)}", "%d %B %Y").date()
+        st = datetime.combine(d, time.fromisoformat(m.group(5)), LONDON)
+        en = datetime.combine(d, time.fromisoformat(m.group(6)), LONDON)
+        out.append(make_event(source, base["title"], st, en, base["location"], base["url"], base["description"]))
+    if not out:
+        raise RuntimeError("couldn't find a day and time on the DesignMyNight page")
+    return list({e["id"]: e for e in out}.values())
+
+
 def scrape(source: dict, today: date) -> tuple[list[dict], str]:
     kind = source.get("type", "auto")
     url = source["url"]
@@ -288,6 +320,9 @@ def scrape(source: dict, today: date) -> tuple[list[dict], str]:
 
     if kind == "meetup" or (kind == "auto" and "meetup.com" in host and "/events/ical" not in url):
         return parse_ical(source, fetch(meetup_ical_url(url)).text, today), "meetup-ical"
+
+    if kind == "designmynight" or (kind == "auto" and "designmynight.com" in host):
+        return parse_designmynight(source, fetch(url).text, today), "designmynight"
 
     if kind == "eventbrite" or (kind == "auto" and "eventbrite." in host and re.match(r"/o/", urlparse(url).path)):
         return parse_eventbrite_organiser(source, fetch(url.split("?")[0]).text), "eventbrite-organiser"
