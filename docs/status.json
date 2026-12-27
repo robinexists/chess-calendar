@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:33+00:00",
+ "updated": "2026-12-27T18:35+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -7,6 +7,13 @@
    "ok": true,
    "method": "recurring",
    "count": 51
+  },
+  {
+   "name": "Hammersmith Chess Club – Adult Beginners",
+   "url": "https://hammerchess.co.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "ok": true,
+   "method": "ical",
+   "count": 1
   }
  ]
 }

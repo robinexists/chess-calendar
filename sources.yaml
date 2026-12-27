@@ -13,6 +13,7 @@
 #   area:   optional, e.g. "Central", "North" — shown on events
 #   location: optional default venue when the source doesn't give one
 #   colour: optional hex colour for this source in the calendar
+#   include: optional regex; only events whose title matches are kept
 #   schedule (recurring only):
 #     - { weekday: Tuesday, start: "19:00", end: "22:00", title: "Club night",
 #         every: 1 }   # every N weeks; optional `from`/`until` dates (YYYY-MM-DD)
@@ -42,3 +43,10 @@ sources:
         title: "Four Corner Club – outdoor chess"
         location: "St John's Square, Clerkenwell, London EC1"
         description: "Free and for all levels. Outdoor chess meetup."
+
+  - name: Hammersmith Chess Club – Adult Beginners
+    url: "https://hammerchess.co.uk/?post_type=tribe_events&ical=1&eventDisplay=list"
+    type: ical
+    area: West
+    include: "adult beginners"
+    location: "The MindSports Centre, Hammersmith"

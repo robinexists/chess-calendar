@@ -18,11 +18,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scrape-and-deploy:
+  scrape:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -69,6 +66,19 @@ jobs:
               subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
           PY
 
+  # Runs once GitHub Pages is enabled (Settings > Pages > Source: GitHub Actions)
+  # and the repository variable PAGES_ENABLED is set to true.
+  deploy:
+    needs: scrape
+    if: vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

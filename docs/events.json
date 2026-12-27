@@ -1,9 +1,22 @@
 {
  "sources": [
-  "Four Corner Club"
+  "Four Corner Club",
+  "Hammersmith Chess Club – Adult Beginners"
  ],
  "colours": {},
  "events": [
+  {
+   "id": "ae1013321071bfdf",
+   "title": "Adult Beginners’ Session",
+   "start": "2026-12-28T18:00:00+00:00",
+   "end": "2026-12-28T19:30:00+00:00",
+   "allDay": false,
+   "location": "The MindSports Centre, Hammersmith",
+   "url": "https://hammerchess.co.uk/event/adult-beginners-session-38/",
+   "description": "Games and coaching for adults who are relatively inexperienced at chess, looking to play others of a similar level over the board, and improve their chess. Suitable for adults new to chess, up to ~900 chess.com / lichess rapid/daily. If you don’t know how the pieces move, you’re very welcome – please do let our coach Jenny know in advance so we can make sure we can meet your needs.",
+   "source": "Hammersmith Chess Club – Adult Beginners",
+   "area": "West"
+  },
   {
    "id": "b5b890e25b52645d",
    "title": "Four Corner Club – outdoor chess",
