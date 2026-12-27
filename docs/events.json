@@ -11,6 +11,7 @@
   "The Plough – Chess Club (Dulwich)"
  ],
  "colours": {},
+ "commuteFrom": "W12",
  "events": [
   {
    "id": "7ba07a385c983815",
@@ -22,7 +23,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "64a79f4e27ae890e",
@@ -34,7 +36,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 47
   },
   {
    "id": "ae1013321071bfdf",
@@ -42,11 +45,12 @@
    "start": "2026-12-28T18:00:00+00:00",
    "end": "2026-12-28T19:30:00+00:00",
    "allDay": false,
-   "location": "The MindSports Centre, Hammersmith",
+   "location": "The MindSports Centre, 21-23 Dalling Road, London W6 0JD",
    "url": "https://hammerchess.co.uk/event/adult-beginners-session-38/",
    "description": "Games and coaching for adults who are relatively inexperienced at chess, looking to play others of a similar level over the board, and improve their chess. Suitable for adults new to chess, up to ~900 chess.com / lichess rapid/daily. If you don’t know how the pieces move, you’re very welcome – please do let our coach Jenny know in advance so we can make sure we can meet your needs.",
    "source": "Hammersmith Chess Club – Adult Beginners",
-   "area": "West"
+   "area": "West",
+   "commute": 24
   },
   {
    "id": "eebf4770e32c9f7f",
@@ -58,7 +62,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "f1ffb56ab88ca268",
@@ -70,7 +75,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "9f6b31330ad0b295",
@@ -82,7 +88,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "b5b890e25b52645d",
@@ -90,13 +97,14 @@
    "start": "2026-12-30T18:00:00+00:00",
    "end": "2026-12-30T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "d76df53183409f2b",
@@ -108,7 +116,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "c586b2342760b876",
@@ -116,13 +125,14 @@
    "start": "2027-01-02T12:00:00+00:00",
    "end": "2027-01-02T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "f790f97026f93202",
@@ -134,7 +144,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "f598df56a0907a7e",
@@ -146,7 +157,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "f0ea510e3aab0caf",
@@ -158,7 +170,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "4a9c21644867125f",
@@ -170,7 +183,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "212b5d06f285086d",
@@ -178,13 +192,14 @@
    "start": "2027-01-06T18:00:00+00:00",
    "end": "2027-01-06T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "38c946623bb3a26e",
@@ -196,7 +211,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-01-06/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "5d7a562a8c07bf90",
@@ -204,13 +220,14 @@
    "start": "2027-01-09T12:00:00+00:00",
    "end": "2027-01-09T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "0a2e6afcf235e93a",
@@ -222,7 +239,8 @@
    "url": "https://www.eventbrite.co.uk/e/casual-chess-meetup-registration-1998134461964",
    "description": "",
    "source": "London Chess Club (Eventbrite)",
-   "area": "South"
+   "area": "South",
+   "commute": 57
   },
   {
    "id": "063238615b30df21",
@@ -234,7 +252,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "45b2c79c3dcc1fb6",
@@ -246,7 +265,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "136e9649cdc78053",
@@ -258,7 +278,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "aa12f5bfbdd8e5ec",
@@ -270,7 +291,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "160e26031555c4cb",
@@ -278,13 +300,14 @@
    "start": "2027-01-13T18:00:00+00:00",
    "end": "2027-01-13T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "571a519759872570",
@@ -296,7 +319,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-01-13/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "7447131c2aa51972",
@@ -304,13 +328,14 @@
    "start": "2027-01-16T12:00:00+00:00",
    "end": "2027-01-16T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "96fdf98067134de7",
@@ -322,7 +347,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "45d693f66cbf29a7",
@@ -334,7 +360,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "cdbc694dbb548263",
@@ -346,7 +373,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "1ab362511f790f33",
@@ -358,7 +386,8 @@
    "url": "https://www.designmynight.com/london/bars/west-end/the-roxy/rnb-chess-club-the-roxy",
    "description": "Good music, good vibes, good moves. Join us on the last Tuesday of every month at The Roxy, Tottenham Court Road for a night of R&B, contemporary pop, Afrobeats, and chess. Free entry — just follow The R&B Chess Club to get in. 10 tables, all levels, everyone welcome.",
    "source": "RNB Chess Club @ The Roxy",
-   "area": "Central"
+   "area": "Central",
+   "commute": 42
   },
   {
    "id": "4386c29fe796445a",
@@ -370,7 +399,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "cef62090dc61463a",
@@ -378,13 +408,14 @@
    "start": "2027-01-20T18:00:00+00:00",
    "end": "2027-01-20T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "d839193129ac6c9b",
@@ -396,7 +427,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-01-20/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "003753bd23ecc312",
@@ -404,13 +436,14 @@
    "start": "2027-01-23T12:00:00+00:00",
    "end": "2027-01-23T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "af50183ef3887b97",
@@ -422,7 +455,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "9b34cd9d470a5166",
@@ -434,7 +468,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "dcdd25b18c40ab68",
@@ -446,7 +481,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "02ed9c60e51bd5f7",
@@ -458,7 +494,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "c9ed359c18f18390",
@@ -466,13 +503,14 @@
    "start": "2027-01-27T18:00:00+00:00",
    "end": "2027-01-27T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "db79cb430b12f330",
@@ -484,7 +522,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-01-27/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "cc8b5ba3989ee9cf",
@@ -492,13 +531,14 @@
    "start": "2027-01-30T12:00:00+00:00",
    "end": "2027-01-30T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "b7200efa6a5405e8",
@@ -510,7 +550,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "64ae3d6a4ed8ae40",
@@ -522,7 +563,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "d8d05b9fe43bbedf",
@@ -534,7 +576,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "33b472877cdc7de7",
@@ -546,7 +589,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "d58045b5ab472d02",
@@ -554,13 +598,14 @@
    "start": "2027-02-03T18:00:00+00:00",
    "end": "2027-02-03T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "512774bd2852f9b7",
@@ -572,7 +617,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-02-03/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "904eedfe3b04e2c8",
@@ -580,13 +626,14 @@
    "start": "2027-02-06T12:00:00+00:00",
    "end": "2027-02-06T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "b072fe99497d6a64",
@@ -598,7 +645,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "f0171c18d68c5257",
@@ -610,7 +658,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "065e66c42979cde4",
@@ -622,7 +671,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "527800a87ddf90ba",
@@ -634,7 +684,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "9229fd8ceaee8b77",
@@ -642,13 +693,14 @@
    "start": "2027-02-10T18:00:00+00:00",
    "end": "2027-02-10T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "88908558c351ea89",
@@ -660,7 +712,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-02-10/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "e4fc30bf6e39f154",
@@ -668,13 +721,14 @@
    "start": "2027-02-13T12:00:00+00:00",
    "end": "2027-02-13T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "904c0e70e5cd5383",
@@ -686,7 +740,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "43026257140e2633",
@@ -698,7 +753,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "71ef36c92a3eb596",
@@ -710,7 +766,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "0969676f3b5eb30a",
@@ -722,7 +779,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "80616a5d4179236f",
@@ -730,13 +788,14 @@
    "start": "2027-02-17T18:00:00+00:00",
    "end": "2027-02-17T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "567c028464aa9713",
@@ -748,7 +807,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-02-17/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "adb3adf7bbf4ddcd",
@@ -756,13 +816,14 @@
    "start": "2027-02-20T12:00:00+00:00",
    "end": "2027-02-20T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "941987db34db4a74",
@@ -774,7 +835,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "0e20af5d6314fd01",
@@ -786,7 +848,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "958c5eec37c1ab08",
@@ -798,7 +861,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "0a9645be866589f5",
@@ -810,7 +874,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "d4559719e3d739dc",
@@ -818,13 +883,14 @@
    "start": "2027-02-24T18:00:00+00:00",
    "end": "2027-02-24T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "8e40e9cf1922b4f2",
@@ -836,7 +902,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-02-24/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "436266f68cdeae1d",
@@ -844,13 +911,14 @@
    "start": "2027-02-27T12:00:00+00:00",
    "end": "2027-02-27T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "0b8a4cd46cdd9b7d",
@@ -862,7 +930,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "beb93ef34b29e7cf",
@@ -874,7 +943,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "02409a471a008853",
@@ -886,7 +956,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "f3ca6e04b00e43d3",
@@ -898,7 +969,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "a1b7ab2a99704768",
@@ -906,13 +978,14 @@
    "start": "2027-03-03T18:00:00+00:00",
    "end": "2027-03-03T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "cee98bc37299957d",
@@ -924,7 +997,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-03-03/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "5025e3708bf3f648",
@@ -932,13 +1006,14 @@
    "start": "2027-03-06T12:00:00+00:00",
    "end": "2027-03-06T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "de1abacd221a4ba2",
@@ -950,7 +1025,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "d8e2b8dfbf1bcbe2",
@@ -962,7 +1038,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "75ad1cfc9fd6bf78",
@@ -974,7 +1051,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "4761508605b2a80c",
@@ -986,7 +1064,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "12ef8526b673eea0",
@@ -994,13 +1073,14 @@
    "start": "2027-03-10T18:00:00+00:00",
    "end": "2027-03-10T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "107782e71604d6fd",
@@ -1012,7 +1092,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-03-10/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "917a1ac64c519f4c",
@@ -1020,13 +1101,14 @@
    "start": "2027-03-13T12:00:00+00:00",
    "end": "2027-03-13T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "1b58898207712c45",
@@ -1038,7 +1120,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "6a25542237b0894a",
@@ -1050,7 +1133,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "f116d054d8ec5cc7",
@@ -1062,7 +1146,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "860254be4b90e8ad",
@@ -1074,7 +1159,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "2b3610b6234d5d6b",
@@ -1082,13 +1168,14 @@
    "start": "2027-03-17T18:00:00+00:00",
    "end": "2027-03-17T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "058c14ede6100e2c",
@@ -1100,7 +1187,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-03-17/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "1152b76862fd23e7",
@@ -1108,13 +1196,14 @@
    "start": "2027-03-20T12:00:00+00:00",
    "end": "2027-03-20T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "35f9b853e390b3fe",
@@ -1126,7 +1215,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "132207ddf2790fea",
@@ -1138,7 +1228,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "4811d06e2b647e1a",
@@ -1150,7 +1241,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "5f4f16649bf21e60",
@@ -1162,7 +1254,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "01b523236eb7bef7",
@@ -1170,13 +1263,14 @@
    "start": "2027-03-24T18:00:00+00:00",
    "end": "2027-03-24T21:30:00+00:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "889e70239aa0a964",
@@ -1188,7 +1282,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-03-24/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "64174b294b3f20c9",
@@ -1196,13 +1291,14 @@
    "start": "2027-03-27T12:00:00+00:00",
    "end": "2027-03-27T15:30:00+00:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "a1f197e16b4d1ed0",
@@ -1214,7 +1310,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "24aedb8ede6b786b",
@@ -1226,7 +1323,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "9ca8a74a73feb414",
@@ -1238,7 +1336,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "d5da6eaeb0bc0dd5",
@@ -1250,7 +1349,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "9432a680d14c6680",
@@ -1258,13 +1358,14 @@
    "start": "2027-03-31T18:00:00+01:00",
    "end": "2027-03-31T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "d02dc8912ef3f307",
@@ -1276,7 +1377,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-03-31/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "9b073b41b4664e8f",
@@ -1284,13 +1386,14 @@
    "start": "2027-04-03T12:00:00+01:00",
    "end": "2027-04-03T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "b9443d19a6324833",
@@ -1302,7 +1405,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "611a967963114ea5",
@@ -1314,7 +1418,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "85d7ba40c8a3187f",
@@ -1326,7 +1431,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "6ee071aa69abec3a",
@@ -1338,7 +1444,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "91e0e71b6dec3410",
@@ -1346,13 +1453,14 @@
    "start": "2027-04-07T18:00:00+01:00",
    "end": "2027-04-07T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "039c82febb782ddf",
@@ -1364,7 +1472,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-04-07/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "9b10a249d9ec0ac8",
@@ -1372,13 +1481,14 @@
    "start": "2027-04-10T12:00:00+01:00",
    "end": "2027-04-10T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "c4cbf9b8eb06156d",
@@ -1390,7 +1500,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "57130587699b17ce",
@@ -1402,7 +1513,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "4211496345a2c6d6",
@@ -1414,7 +1526,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "61a0d1891bd09f96",
@@ -1426,7 +1539,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "250bec75be22e6be",
@@ -1434,13 +1548,14 @@
    "start": "2027-04-14T18:00:00+01:00",
    "end": "2027-04-14T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "fe318653f54f059a",
@@ -1452,7 +1567,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-04-14/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "ae57544a5ef6cc78",
@@ -1460,13 +1576,14 @@
    "start": "2027-04-17T12:00:00+01:00",
    "end": "2027-04-17T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "9194383d5629274b",
@@ -1478,7 +1595,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "81c340f55a922ade",
@@ -1490,7 +1608,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "8b664b3875bd8ead",
@@ -1502,7 +1621,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "abb99741547ecbce",
@@ -1514,7 +1634,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "b2e43e529ede711f",
@@ -1522,13 +1643,14 @@
    "start": "2027-04-21T18:00:00+01:00",
    "end": "2027-04-21T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "1e443d4568be1b2c",
@@ -1540,7 +1662,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-04-21/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "2c7a2b201d914fd3",
@@ -1548,13 +1671,14 @@
    "start": "2027-04-24T12:00:00+01:00",
    "end": "2027-04-24T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "c82555734a783625",
@@ -1566,7 +1690,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "90de7a831a611268",
@@ -1578,7 +1703,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "aa8710b7d8a39a6c",
@@ -1590,7 +1716,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "338ba4983c703b70",
@@ -1602,7 +1729,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "f519a32a3e3c839c",
@@ -1610,13 +1738,14 @@
    "start": "2027-04-28T18:00:00+01:00",
    "end": "2027-04-28T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "7cd9376cd5ec19d0",
@@ -1628,7 +1757,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-04-28/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "90e7d9c99f4a2197",
@@ -1636,13 +1766,14 @@
    "start": "2027-05-01T12:00:00+01:00",
    "end": "2027-05-01T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "de818f14515a016d",
@@ -1654,7 +1785,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "2d8eb6e905831535",
@@ -1666,7 +1798,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "da3a1642ef0664f7",
@@ -1678,7 +1811,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "8b380468ea20cd8f",
@@ -1690,7 +1824,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "72ee8134207f2cc7",
@@ -1698,13 +1833,14 @@
    "start": "2027-05-05T18:00:00+01:00",
    "end": "2027-05-05T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "bf0e3a928e726d8e",
@@ -1716,7 +1852,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-05-05/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "e62b58240e36be40",
@@ -1724,13 +1861,14 @@
    "start": "2027-05-08T12:00:00+01:00",
    "end": "2027-05-08T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "81b7e9d79a552428",
@@ -1742,7 +1880,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "8ba07dac60e93953",
@@ -1754,7 +1893,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "b88b598db367e0e4",
@@ -1766,7 +1906,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "27bae7fe409f9855",
@@ -1778,7 +1919,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "528a60cffead1d02",
@@ -1786,13 +1928,14 @@
    "start": "2027-05-12T18:00:00+01:00",
    "end": "2027-05-12T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "be4bcae84040fcfd",
@@ -1804,7 +1947,8 @@
    "url": "https://setspace.uk/event/peckham-chess-club/2027-05-12/",
    "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
    "source": "SET Social – Peckham Chess Club",
-   "area": "South"
+   "area": "South",
+   "commute": 77
   },
   {
    "id": "32471a045307e61b",
@@ -1812,13 +1956,14 @@
    "start": "2027-05-15T12:00:00+01:00",
    "end": "2027-05-15T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "c381a5aefc4ad774",
@@ -1830,7 +1975,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "93dda6056e6b68b5",
@@ -1842,7 +1988,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "2c6ed6238d0b481f",
@@ -1854,7 +2001,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "4f03af7589ba9374",
@@ -1866,7 +2014,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "901f5c61ae43a38a",
@@ -1874,13 +2023,14 @@
    "start": "2027-05-19T18:00:00+01:00",
    "end": "2027-05-19T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "fe7a5871a7b41787",
@@ -1888,13 +2038,14 @@
    "start": "2027-05-22T12:00:00+01:00",
    "end": "2027-05-22T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "0f7a9f2b1b3d4045",
@@ -1906,7 +2057,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "08ba6234480f49d9",
@@ -1918,7 +2070,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "1f41e1f55afd452f",
@@ -1930,7 +2083,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "a2db58539023e764",
@@ -1942,7 +2096,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "17678dc12cce6629",
@@ -1950,13 +2105,14 @@
    "start": "2027-05-26T18:00:00+01:00",
    "end": "2027-05-26T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "a636acbad11455d2",
@@ -1964,13 +2120,14 @@
    "start": "2027-05-29T12:00:00+01:00",
    "end": "2027-05-29T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "085ae64db1c96ce0",
@@ -1982,7 +2139,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "2e4933196dffd718",
@@ -1994,7 +2152,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "6dc9d8618ff67a8d",
@@ -2006,7 +2165,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "49797404fe0a000f",
@@ -2018,7 +2178,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "c866c174b78cb1af",
@@ -2026,13 +2187,14 @@
    "start": "2027-06-02T18:00:00+01:00",
    "end": "2027-06-02T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "6da4546b5d1e1459",
@@ -2040,13 +2202,14 @@
    "start": "2027-06-05T12:00:00+01:00",
    "end": "2027-06-05T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "85e666c99ada32af",
@@ -2058,7 +2221,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "2456cd342736c406",
@@ -2070,7 +2234,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "9380ec69aa8b2b1e",
@@ -2082,7 +2247,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "27c7695b909f70b0",
@@ -2094,7 +2260,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "dc5b5b98445ba6a3",
@@ -2102,13 +2269,14 @@
    "start": "2027-06-09T18:00:00+01:00",
    "end": "2027-06-09T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "1f11b1ab9d3fec83",
@@ -2116,13 +2284,14 @@
    "start": "2027-06-12T12:00:00+01:00",
    "end": "2027-06-12T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "9c607cc9e1ec85e3",
@@ -2134,7 +2303,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "860a47bab1421473",
@@ -2146,7 +2316,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "383f827f452eacf8",
@@ -2158,7 +2329,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "5b3bb6740251350f",
@@ -2170,7 +2342,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "ed127349d21dc72a",
@@ -2178,13 +2351,14 @@
    "start": "2027-06-16T18:00:00+01:00",
    "end": "2027-06-16T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "940af977f765d228",
@@ -2192,13 +2366,14 @@
    "start": "2027-06-19T12:00:00+01:00",
    "end": "2027-06-19T15:30:00+01:00",
    "allDay": false,
-   "location": "St John's Square, Clerkenwell, London EC1",
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   },
   {
    "id": "100d8f6a7cd8f956",
@@ -2210,7 +2385,8 @@
    "url": "https://londonwomenchess.org.uk/events",
    "description": "",
    "source": "London Women Chess Club – Social Chess",
-   "area": "Central"
+   "area": "Central",
+   "commute": 44
   },
   {
    "id": "499554fe77384bd7",
@@ -2222,7 +2398,8 @@
    "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
    "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
    "source": "The Plough – Chess Club (Dulwich)",
-   "area": "South"
+   "area": "South",
+   "commute": 83
   },
   {
    "id": "20c3d1536dfb102f",
@@ -2234,7 +2411,8 @@
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
    "description": "ChessBox - Weekly Chess Club in East London at Snoozebox Olympic Park. Looking for a chess club in East London? ChessBox at Snoozebox Olympic Park is Stratford’s weekly chess night - open to all levels, every Tuesday, right in the heart of Queen Elizabeth Olympic Park. Whether you’re picking up a chess piece for the first time or you’ve been playing for years, ChessBox is the most welcoming chess club in East London. No pressure. Just great games and good vibes. Every Tuesday 🕖 Doors open: 6:30pm | Play starts: 7:00pm 📍 Snoozebox Olympic Park, Pudding Mill Lane, London E15 2NQ 🎟️ Free entry -…",
    "source": "ChessBox (Stratford)",
-   "area": "East"
+   "area": "East",
+   "commute": 63
   },
   {
    "id": "e2bf5294a4572805",
@@ -2246,7 +2424,8 @@
    "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
    "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West"
+   "area": "West",
+   "commute": 46
   },
   {
    "id": "8cc75062809b49ee",
@@ -2254,13 +2433,14 @@
    "start": "2027-06-23T18:00:00+01:00",
    "end": "2027-06-23T21:30:00+01:00",
    "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C",
+   "location": "Granary Square, King's Cross, London N1C 4BH",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
    "area": "Central",
    "paused": true,
-   "pausedNote": "On winter break"
+   "pausedNote": "On winter break",
+   "commute": 47
   }
  ]
 }

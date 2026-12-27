@@ -66,6 +66,13 @@
   details.status summary { cursor: pointer; }
   details.status li.err { color: var(--warn); }
   .toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: 13px; }
+  .seg button { border: 0; background: var(--panel); color: var(--ink); padding: 5px 10px; font: inherit; cursor: pointer; }
+  .seg button[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 13px; color: var(--muted); margin: -4px 0 12px; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+  body.by-commute .chip .dot { display: none; }
   .fc-event.paused { opacity: .45; filter: grayscale(1); }
   .fc-event.paused .fc-event-title, .fc-event.paused .fc-list-event-title a { text-decoration: line-through; }
   .paused-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px;
@@ -87,8 +94,13 @@
 <main>
   <div class="filters" id="filters">
     <input type="search" id="q" placeholder="Search events, venues…" aria-label="Search events">
+    <span class="toggle">Colour by
+      <span class="seg" role="group" aria-label="Colour events by">
+        <button type="button" data-mode="commute">Commute</button><button type="button" data-mode="source">Source</button>
+      </span></span>
     <label class="toggle" id="paused-toggle" hidden><input type="checkbox" id="show-paused" checked> Show paused sessions</label>
   </div>
+  <div class="legend" id="legend" hidden></div>
   <div class="card"><div id="calendar"></div></div>
   <details class="status"><summary>Sources</summary><ul id="status"></ul>
     <p>Owner tools: <a href="https://github.com/robinexists/chess-calendar/actions/workflows/pause-source.yml" target="_blank" rel="noopener">pause or resume a source</a>
@@ -113,7 +125,28 @@
 
 <script>
 const PALETTE = ["#2f5d50","#b5651d","#3d5a98","#8e3b5b","#5f7d2a","#7a4fa0","#2a7f8e","#a4442f","#6b6a3a","#4d4d8f"];
-const state = { events: [], hidden: new Set(), query: "", colours: {}, showPaused: true };
+const state = { events: [], hidden: new Set(), query: "", colours: {}, showPaused: true,
+                colourMode: localStorage.getItem("colourMode") || "commute", commuteFrom: "" };
+const BANDS = [
+  { max: 30, colour: "#2e8b57", label: "under 30 min" },
+  { max: 45, colour: "#8fae1b", label: "30–45 min" },
+  { max: 60, colour: "#e0a100", label: "45–60 min" },
+  { max: Infinity, colour: "#d1495b", label: "over 60 min" },
+];
+const UNKNOWN = "#7d8590";
+function commuteColour(min) { return min == null ? UNKNOWN : BANDS.find(b => min < b.max).colour; }
+function eventColour(e) {
+  if (e.paused) return "#9a9a96";
+  return state.colourMode === "commute" ? commuteColour(e.commute) : colourFor(e.source);
+}
+function setColourMode(mode) {
+  state.colourMode = mode; localStorage.setItem("colourMode", mode);
+  document.body.classList.toggle("by-commute", mode === "commute");
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+  document.getElementById("legend").hidden = mode !== "commute";
+  refresh();
+}
+document.querySelectorAll(".seg button").forEach(b => b.onclick = () => setColourMode(b.dataset.mode));
 
 const fmtDay = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
 const fmtTime = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
@@ -152,7 +185,7 @@ function refresh() {
     .filter(e => state.showPaused || !e.paused)
     .filter(e => !q || [e.title, e.location, e.description, e.source, e.area].join(" ").toLowerCase().includes(q))
     .map(e => ({ id: e.id, title: e.title, start: e.start, end: e.end || undefined, allDay: e.allDay,
-                 color: e.paused ? "#9a9a96" : colourFor(e.source), classNames: e.paused ? ["paused"] : [],
+                 color: eventColour(e), classNames: e.paused ? ["paused"] : [],
                  extendedProps: { raw: e } })));
 }
 
@@ -164,7 +197,8 @@ function openEvent(e) {
   t.textContent = e.title;
   if (e.paused) { const b = document.createElement("span"); b.className = "paused-badge"; b.textContent = e.pausedNote || "Paused"; t.append(b); }
   document.getElementById("d-when").textContent = "🗓 " + when;
-  document.getElementById("d-where").textContent = e.location ? "📍 " + e.location : "";
+  document.getElementById("d-where").textContent = (e.location ? "📍 " + e.location : "") +
+    (e.commute != null ? `  ·  🚇 about ${e.commute} min from ${state.commuteFrom}` : "");
   document.getElementById("d-source").textContent = "Source: " + e.source + (e.area ? " · " + e.area : "");
   document.getElementById("d-desc").textContent = e.description || "";
   document.getElementById("d-link").href = e.url;
@@ -232,7 +266,14 @@ Promise.all([
   state.events = data.events || [];
   state.sources = data.sources || [...new Set(state.events.map(e => e.source))];
   state.colours = data.colours || {};
+  state.commuteFrom = data.commuteFrom || "";
+  document.getElementById("legend").innerHTML =
+    `<span>Public transport from <strong>${state.commuteFrom}</strong> (weekday, leaving 5:30pm):</span>` +
+    BANDS.map(b => `<span><i style="background:${b.colour}"></i>${b.label}</span>`).join("") +
+    `<span><i style="background:${UNKNOWN}"></i>unknown</span>`;
+  if (!state.commuteFrom) state.colourMode = "source";
   buildFilters();
+  setColourMode(state.colourMode);
   document.getElementById("paused-toggle").hidden = !state.events.some(e => e.paused);
   refresh();
   if (status) {

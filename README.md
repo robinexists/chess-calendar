@@ -41,3 +41,9 @@ cd docs && python3 -m http.server 8000
 Paused sources show greyed out on the calendar and are left out of the .ics feed.
 On GitHub go to **Actions → Pause or resume a source → Run workflow**, enter the source name and pick
 `pause` or `resume`. The calendar republishes within a couple of minutes.
+
+## Commute colouring
+
+Events are coloured by public-transport time from `commute_from` in `sources.yaml` (currently `W12`),
+using TfL's Journey Planner for a weekday 5:30pm departure. Times are cached per venue in
+`scraper/commute_cache.json`; change `commute_from` (e.g. to your full postcode) and they are recalculated.

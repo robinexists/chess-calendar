@@ -29,6 +29,9 @@
 #           monitor. Any change (e.g. a new session) opens a GitHub issue. Once
 #           the schedule is updated, copy the new text into scraper/watch/<name>.txt
 
+# Events are coloured by public-transport time from here (postcode or district, e.g. W12 or W12 7RJ).
+commute_from: W12
+
 sources:
   - name: Four Corner Club
     url: https://www.fourcorner.club/
@@ -43,13 +46,13 @@ sources:
         start: "18:00"
         end: "21:30"
         title: "Four Corner Club – outdoor chess"
-        location: "Granary Square, King's Cross, London N1C"
+        location: "Granary Square, King's Cross, London N1C 4BH"
         description: "Free and for all levels. Outdoor chess meetup."
       - weekday: Saturday
         start: "12:00"
         end: "15:30"
         title: "Four Corner Club – outdoor chess"
-        location: "St John's Square, Clerkenwell, London EC1"
+        location: "St John's Square, Clerkenwell, London EC1M 5RF"
         description: "Free and for all levels. Outdoor chess meetup."
 
   - name: Hammersmith Chess Club – Adult Beginners
@@ -58,7 +61,7 @@ sources:
     type: ical
     area: West
     include: "adult beginners"
-    location: "The MindSports Centre, Hammersmith"
+    location: "The MindSports Centre, 21-23 Dalling Road, London W6 0JD"
 
   - name: London Women Chess Club – Social Chess
     url: "https://calendar.google.com/calendar/ical/londonwomenchessclub%40gmail.com/public/basic.ics"

@@ -389,12 +389,17 @@ def main() -> int:
         if entry.get("changed"):
             print(f"      ! watched section changed on {src['url']}")
 
+    if config.get("commute_from"):
+        from commute import add_commutes
+        add_commutes(all_events, str(config["commute_from"]))
+
     unique = {e["id"]: e for e in all_events}
     events = sorted(unique.values(), key=lambda e: (e["start"], e["title"]))
     colours = {s["name"]: s.get("colour") for s in sources if s.get("colour")}
 
     DOCS.mkdir(exist_ok=True)
-    payload = {"sources": [s["name"] for s in sources], "colours": colours, "events": events}
+    payload = {"sources": [s["name"] for s in sources], "colours": colours,
+               "commuteFrom": config.get("commute_from"), "events": events}
     new_json = json.dumps(payload, indent=1, ensure_ascii=False)
     status_file = DOCS / "status.json"
     old_status = json.loads(status_file.read_text()).get("sources") if status_file.exists() else None
