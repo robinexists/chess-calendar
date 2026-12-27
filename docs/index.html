@@ -65,6 +65,11 @@
   details.status { margin-top: 18px; color: var(--muted); font-size: 13px; }
   details.status summary { cursor: pointer; }
   details.status li.err { color: var(--warn); }
+  .toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; }
+  .fc-event.paused { opacity: .45; filter: grayscale(1); }
+  .fc-event.paused .fc-event-title, .fc-event.paused .fc-list-event-title a { text-decoration: line-through; }
+  .paused-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px;
+                  background: var(--line); color: var(--muted); vertical-align: middle; }
 </style>
 </head>
 <body>
@@ -74,12 +79,15 @@
     <p class="sub" id="updated">Chess sessions around London, refreshed daily from club and event pages.</p>
   </div>
   <div class="actions">
+    <a href="https://github.com/robinexists/chess-calendar/issues/new?template=add-source.yml" target="_blank" rel="noopener"
+       title="Paste a link to a club or event page and its events are added">＋ Add a source</a>
     <a id="subscribe" href="events.ics" title="Add to Google Calendar, Apple Calendar or Outlook">Subscribe (.ics)</a>
   </div>
 </header>
 <main>
   <div class="filters" id="filters">
     <input type="search" id="q" placeholder="Search events, venues…" aria-label="Search events">
+    <label class="toggle" id="paused-toggle" hidden><input type="checkbox" id="show-paused" checked> Show paused sessions</label>
   </div>
   <div class="card"><div id="calendar"></div></div>
   <details class="status"><summary>Sources</summary><ul id="status"></ul></details>
@@ -101,7 +109,7 @@
 
 <script>
 const PALETTE = ["#2f5d50","#b5651d","#3d5a98","#8e3b5b","#5f7d2a","#7a4fa0","#2a7f8e","#a4442f","#6b6a3a","#4d4d8f"];
-const state = { events: [], hidden: new Set(), query: "", colours: {} };
+const state = { events: [], hidden: new Set(), query: "", colours: {}, showPaused: true };
 
 const fmtDay = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/London" });
 const fmtTime = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
@@ -137,16 +145,20 @@ function refresh() {
   calendar.removeAllEvents();
   calendar.addEventSource(state.events
     .filter(e => !state.hidden.has(e.source))
+    .filter(e => state.showPaused || !e.paused)
     .filter(e => !q || [e.title, e.location, e.description, e.source, e.area].join(" ").toLowerCase().includes(q))
     .map(e => ({ id: e.id, title: e.title, start: e.start, end: e.end || undefined, allDay: e.allDay,
-                 color: colourFor(e.source), extendedProps: { raw: e } })));
+                 color: e.paused ? "#9a9a96" : colourFor(e.source), classNames: e.paused ? ["paused"] : [],
+                 extendedProps: { raw: e } })));
 }
 
 function openEvent(e) {
   const s = new Date(e.start);
   let when = fmtDay.format(s);
   if (!e.allDay) when += ", " + fmtTime.format(s) + (e.end ? "–" + fmtTime.format(new Date(e.end)) : "");
-  document.getElementById("d-title").textContent = e.title;
+  const t = document.getElementById("d-title");
+  t.textContent = e.title;
+  if (e.paused) { const b = document.createElement("span"); b.className = "paused-badge"; b.textContent = e.pausedNote || "Paused"; t.append(b); }
   document.getElementById("d-when").textContent = "🗓 " + when;
   document.getElementById("d-where").textContent = e.location ? "📍 " + e.location : "";
   document.getElementById("d-source").textContent = "Source: " + e.source + (e.area ? " · " + e.area : "");
@@ -156,6 +168,7 @@ function openEvent(e) {
 }
 document.getElementById("d-close").onclick = () => document.getElementById("dlg").close();
 document.getElementById("dlg").addEventListener("click", ev => { if (ev.target.id === "dlg") ev.target.close(); });
+document.getElementById("show-paused").addEventListener("change", ev => { state.showPaused = ev.target.checked; refresh(); });
 document.getElementById("q").addEventListener("input", ev => { state.query = ev.target.value; refresh(); });
 
 function buildFilters() {
@@ -188,6 +201,7 @@ Promise.all([
   state.sources = data.sources || [...new Set(state.events.map(e => e.source))];
   state.colours = data.colours || {};
   buildFilters();
+  document.getElementById("paused-toggle").hidden = !state.events.some(e => e.paused);
   refresh();
   if (status) {
     const d = new Date(status.updated);
@@ -198,7 +212,7 @@ Promise.all([
       const li = document.createElement("li");
       if (!s.ok) li.className = "err";
       const a = document.createElement("a"); a.href = s.url; a.textContent = s.name; a.target = "_blank"; a.rel = "noopener";
-      li.append(a, ` — ${s.count} events` + (s.ok ? "" : ` (last fetch failed, showing previous data: ${s.error})`));
+      li.append(a, ` — ${s.count} events` + (s.paused ? " (paused)" : "") + (s.ok ? "" : ` (last fetch failed, showing previous data: ${s.error})`));
       ul.appendChild(li);
     }
   }

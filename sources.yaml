@@ -14,6 +14,9 @@
 #   location: optional default venue when the source doesn't give one
 #   colour: optional hex colour for this source in the calendar
 #   include: optional regex; only events whose title matches are kept
+#   paused: true to show this source's events greyed out (e.g. a winter break)
+#           and leave them out of the .ics feed. Set to false or delete to resume.
+#   paused_note: optional label for paused events, e.g. "On winter break"
 #   schedule (recurring only):
 #     - { weekday: Tuesday, start: "19:00", end: "22:00", title: "Club night",
 #         every: 1 }   # every N weeks; optional `from`/`until` dates (YYYY-MM-DD)
@@ -28,6 +31,8 @@ sources:
     url: https://www.fourcorner.club/
     type: recurring
     area: Central
+    paused: true          # winter hiatus - change to false when sessions restart
+    paused_note: "On winter break"
     expect: ["Granary Square", "6pm - 9:30pm", "St. John's Square", "12pm - 3:30pm"]
     watch: { from: "Meetups Free and for all levels", to: "...your city?" }
     schedule:

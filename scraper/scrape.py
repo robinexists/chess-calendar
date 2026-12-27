@@ -297,6 +297,11 @@ def main() -> int:
             events = [e for e in events if in_window(e, today)]
             if src.get("include"):  # keep only events whose title matches this regex
                 events = [e for e in events if re.search(src["include"], e["title"], re.I)]
+            if src.get("paused"):  # shown greyed out on the page, left out of the .ics feed
+                for e in events:
+                    e["paused"] = True
+                    e["pausedNote"] = src.get("paused_note", "Paused")
+            entry["paused"] = bool(src.get("paused"))
             entry.update(ok=True, method=method, count=len(events))
             if src.get("_changed"):
                 entry["changed"] = src.pop("_changed")
@@ -340,6 +345,8 @@ def write_ics(events: list[dict]) -> None:
     cal.add("x-wr-calname", "London Chess Sessions")
     cal.add("x-wr-timezone", "Europe/London")
     for e in events:
+        if e.get("paused"):
+            continue
         ve = icalendar.Event()
         ve.add("uid", f"{e['id']}@london-chess-calendar")
         ve.add("summary", e["title"])

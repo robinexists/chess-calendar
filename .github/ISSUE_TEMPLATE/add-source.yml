@@ -1,0 +1,37 @@
+name: Add a chess source
+description: Paste a link to a club or event page and its events are added to the calendar.
+title: "Add source: "
+labels: ["add-source"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Page, Meetup group, Eventbrite page or .ics calendar feed with the chess sessions.
+      placeholder: https://…
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: How it should appear in the calendar filter.
+      placeholder: e.g. Hammersmith Chess Club
+    validations:
+      required: true
+  - type: input
+    id: include
+    attributes:
+      label: Only events whose title contains (optional)
+      description: Leave blank to take every event on the page. Separate alternatives with |
+      placeholder: e.g. beginners|rapidplay
+  - type: input
+    id: area
+    attributes:
+      label: Area of London (optional)
+      placeholder: e.g. West
+  - type: input
+    id: location
+    attributes:
+      label: Default venue (optional)
+      description: Used when the page doesn't say where events are.
