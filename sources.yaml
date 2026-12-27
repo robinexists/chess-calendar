@@ -4,11 +4,12 @@
 # Fields:
 #   name:   label shown in the calendar filter (required)
 #   url:    page or feed to read (required)
-#   type:   auto (default) | ical | meetup | jsonld | recurring
+#   type:   auto (default) | ical | meetup | jsonld | eventbrite | recurring
 #             auto      - detect: iCal feed, Meetup group, or schema.org Event data on the page
 #             ical      - an .ics / webcal feed
 #             meetup    - a meetup.com group URL (its public iCal feed is used)
-#             jsonld    - a page with schema.org Event markup (Eventbrite, many club sites)
+#             jsonld    - a page with schema.org Event markup (Eventbrite event pages, many club sites)
+#             eventbrite - an Eventbrite organiser page (eventbrite.co.uk/o/...)
 #             recurring - the page only describes a regular slot; give `schedule` below
 #   area:   optional, e.g. "Central", "North" — shown on events
 #   location: optional default venue when the source doesn't give one
@@ -68,4 +69,9 @@ sources:
   - name: SET Social – Peckham Chess Club
     url: https://setspace.uk/series/peckham-chess-club/
     type: jsonld
+    area: South
+
+  - name: London Chess Club (Eventbrite)
+    url: https://www.eventbrite.co.uk/o/london-chess-club-44051435533
+    type: eventbrite
     area: South

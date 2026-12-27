@@ -3,7 +3,8 @@
   "Four Corner Club",
   "Hammersmith Chess Club – Adult Beginners",
   "London Women Chess Club – Social Chess",
-  "SET Social – Peckham Chess Club"
+  "SET Social – Peckham Chess Club",
+  "London Chess Club (Eventbrite)"
  ],
  "colours": {},
  "events": [
@@ -134,6 +135,18 @@
    "area": "Central",
    "paused": true,
    "pausedNote": "On winter break"
+  },
+  {
+   "id": "0a2e6afcf235e93a",
+   "title": "Casual Chess Meetup",
+   "start": "2027-01-10T12:00:00+00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Fabal Beerhall - Bermondsey Beer Mile, 88 Druid Street, London, SE1 2AN",
+   "url": "https://www.eventbrite.co.uk/e/casual-chess-meetup-registration-1998134461964",
+   "description": "",
+   "source": "London Chess Club (Eventbrite)",
+   "area": "South"
   },
   {
    "id": "063238615b30df21",

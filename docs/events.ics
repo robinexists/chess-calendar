@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20261213T130000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:7ba07a385c983815@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -19,7 +19,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20261220T130000Z
 DTEND:20261220T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:64a79f4e27ae890e@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -30,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Beginners’ Session
 DTSTART:20261228T180000Z
 DTEND:20261228T193000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:ae1013321071bfdf@london-chess-calendar
 DESCRIPTION:Games and coaching for adults who are relatively inexperienced
   at chess\, looking to play others of a similar level over the board\, and
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20261230T180000Z
 DTEND:20261230T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:d76df53183409f2b@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270103T130000Z
 DTEND:20270103T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:f790f97026f93202@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270106T180000Z
 DTEND:20270106T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:38c946623bb3a26e@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -82,10 +82,22 @@ LOCATION:SET Social\, 55a Nigel Road\, London\, SE15 4NP
 URL:https://setspace.uk/event/peckham-chess-club/2027-01-06/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Casual Chess Meetup
+DTSTART:20270110T120000Z
+DTSTAMP:20261227T185748Z
+UID:0a2e6afcf235e93a@london-chess-calendar
+DESCRIPTION:Source: London Chess Club (Eventbrite) — https://www.eventbr
+ ite.co.uk/e/casual-chess-meetup-registration-1998134461964
+LOCATION:Fabal Beerhall - Bermondsey Beer Mile\, 88 Druid Street\, London
+ \, SE1 2AN
+URL:https://www.eventbrite.co.uk/e/casual-chess-meetup-registration-199813
+ 4461964
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270110T130000Z
 DTEND:20270110T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:063238615b30df21@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -97,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270113T180000Z
 DTEND:20270113T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:571a519759872570@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -110,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270117T130000Z
 DTEND:20270117T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:96fdf98067134de7@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -122,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270120T180000Z
 DTEND:20270120T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:d839193129ac6c9b@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -135,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270124T130000Z
 DTEND:20270124T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:af50183ef3887b97@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -147,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270127T180000Z
 DTEND:20270127T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:db79cb430b12f330@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -160,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270131T130000Z
 DTEND:20270131T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:b7200efa6a5405e8@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -172,7 +184,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270203T180000Z
 DTEND:20270203T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:512774bd2852f9b7@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -185,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270207T130000Z
 DTEND:20270207T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:b072fe99497d6a64@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -197,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270210T180000Z
 DTEND:20270210T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:88908558c351ea89@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -210,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270214T130000Z
 DTEND:20270214T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:904c0e70e5cd5383@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -222,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270217T180000Z
 DTEND:20270217T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:567c028464aa9713@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -235,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270221T130000Z
 DTEND:20270221T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:941987db34db4a74@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -247,7 +259,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270224T180000Z
 DTEND:20270224T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:8e40e9cf1922b4f2@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -260,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270228T130000Z
 DTEND:20270228T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:0b8a4cd46cdd9b7d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -272,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270303T180000Z
 DTEND:20270303T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:cee98bc37299957d@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -285,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270307T130000Z
 DTEND:20270307T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:de1abacd221a4ba2@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -297,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270310T180000Z
 DTEND:20270310T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:107782e71604d6fd@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -310,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270314T130000Z
 DTEND:20270314T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:1b58898207712c45@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -322,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270317T180000Z
 DTEND:20270317T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:058c14ede6100e2c@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -335,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270321T130000Z
 DTEND:20270321T170000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:35f9b853e390b3fe@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -347,7 +359,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270324T180000Z
 DTEND:20270324T230000Z
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:889e70239aa0a964@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -360,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270328T130000
 DTEND;TZID="UTC+01:00":20270328T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:a1f197e16b4d1ed0@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -372,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270331T180000
 DTEND;TZID="UTC+01:00":20270331T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:d02dc8912ef3f307@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -385,7 +397,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270404T130000
 DTEND;TZID="UTC+01:00":20270404T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:b9443d19a6324833@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -397,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270407T180000
 DTEND;TZID="UTC+01:00":20270407T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:039c82febb782ddf@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -410,7 +422,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270411T130000
 DTEND;TZID="UTC+01:00":20270411T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:c4cbf9b8eb06156d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -422,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270414T180000
 DTEND;TZID="UTC+01:00":20270414T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:fe318653f54f059a@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -435,7 +447,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270418T130000
 DTEND;TZID="UTC+01:00":20270418T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:9194383d5629274b@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -447,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270421T180000
 DTEND;TZID="UTC+01:00":20270421T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:1e443d4568be1b2c@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -460,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270425T130000
 DTEND;TZID="UTC+01:00":20270425T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:c82555734a783625@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -472,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270428T180000
 DTEND;TZID="UTC+01:00":20270428T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:7cd9376cd5ec19d0@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -485,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270502T130000
 DTEND;TZID="UTC+01:00":20270502T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:de818f14515a016d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -497,7 +509,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270505T180000
 DTEND;TZID="UTC+01:00":20270505T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:bf0e3a928e726d8e@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -510,7 +522,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270509T130000
 DTEND;TZID="UTC+01:00":20270509T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:81b7e9d79a552428@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -522,7 +534,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270512T180000
 DTEND;TZID="UTC+01:00":20270512T230000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:be4bcae84040fcfd@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -535,7 +547,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270516T130000
 DTEND;TZID="UTC+01:00":20270516T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:c381a5aefc4ad774@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -547,7 +559,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270523T130000
 DTEND;TZID="UTC+01:00":20270523T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:0f7a9f2b1b3d4045@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -559,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270530T130000
 DTEND;TZID="UTC+01:00":20270530T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:085ae64db1c96ce0@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -571,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270606T130000
 DTEND;TZID="UTC+01:00":20270606T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:85e666c99ada32af@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -583,7 +595,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270613T130000
 DTEND;TZID="UTC+01:00":20270613T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:9c607cc9e1ec85e3@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -595,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270620T130000
 DTEND;TZID="UTC+01:00":20270620T170000
-DTSTAMP:20261227T184924Z
+DTSTAMP:20261227T185748Z
 UID:100d8f6a7cd8f956@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events

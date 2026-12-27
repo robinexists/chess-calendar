@@ -233,6 +233,42 @@ def check_watch(source: dict, text: str) -> None:
         source["_changed"] = {"snapshot": str(snap.relative_to(ROOT)), "before": accepted, "after": section}
 
 
+def find_key(node, key):
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k == key:
+                yield v
+            yield from find_key(v, key)
+    elif isinstance(node, list):
+        for x in node:
+            yield from find_key(x, key)
+
+
+def parse_eventbrite_organiser(source: dict, page: str) -> list[dict]:
+    """Eventbrite organiser pages (/o/...) carry their upcoming events in __NEXT_DATA__."""
+    tag = BeautifulSoup(page, "html.parser").find("script", id="__NEXT_DATA__")
+    if not tag or not tag.string:
+        raise RuntimeError("Eventbrite page has no __NEXT_DATA__ block")
+    data = json.loads(tag.string)
+    out = []
+    for lst in find_key(data, "upcomingEvents"):
+        for e in lst if isinstance(lst, list) else []:
+            if e.get("is_cancelled") or not e.get("start_date"):
+                continue
+            tz = ZoneInfo(e.get("timezone") or "Europe/London")
+            start = datetime.fromisoformat(f"{e['start_date']}T{e.get('start_time') or '00:00:00'}").replace(tzinfo=tz)
+            end = None
+            if not e.get("hide_end_date") and e.get("end_date"):
+                end = datetime.fromisoformat(f"{e['end_date']}T{e.get('end_time') or '00:00:00'}").replace(tzinfo=tz)
+                if end <= start:
+                    end = None
+            venue = e.get("primary_venue") or {}
+            addr = (venue.get("address") or {}).get("localized_address_display", "")
+            location = ", ".join(x for x in (venue.get("name"), addr) if x)
+            out.append(make_event(source, e.get("name"), start, end, location, e.get("url"), e.get("summary")))
+    return out
+
+
 def scrape(source: dict, today: date) -> tuple[list[dict], str]:
     kind = source.get("type", "auto")
     url = source["url"]
@@ -252,6 +288,9 @@ def scrape(source: dict, today: date) -> tuple[list[dict], str]:
 
     if kind == "meetup" or (kind == "auto" and "meetup.com" in host and "/events/ical" not in url):
         return parse_ical(source, fetch(meetup_ical_url(url)).text, today), "meetup-ical"
+
+    if kind == "eventbrite" or (kind == "auto" and "eventbrite." in host and re.match(r"/o/", urlparse(url).path)):
+        return parse_eventbrite_organiser(source, fetch(url.split("?")[0]).text), "eventbrite-organiser"
 
     resp = fetch(url)
     body = resp.text
