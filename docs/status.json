@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:01+00:00",
+ "updated": "2026-12-28T14:15+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -7,7 +7,7 @@
    "paused": true,
    "ok": true,
    "method": "recurring",
-   "count": 51
+   "count": 52
   },
   {
    "name": "Hammersmith Chess Club – Adult Beginners",
@@ -15,7 +15,7 @@
    "paused": false,
    "ok": true,
    "method": "ical",
-   "count": 1
+   "count": 0
   },
   {
    "name": "London Women Chess Club – Social Chess",
@@ -23,7 +23,7 @@
    "paused": false,
    "ok": true,
    "method": "ical",
-   "count": 27
+   "count": 26
   },
   {
    "name": "SET Social – Peckham Chess Club",

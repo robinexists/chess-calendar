@@ -14,19 +14,6 @@
  "commuteFrom": "W12",
  "events": [
   {
-   "id": "7ba07a385c983815",
-   "title": "LWCC Weekly Social Chess & Chat",
-   "start": "2026-12-13T13:00:00+00:00",
-   "end": "2026-12-13T17:00:00+00:00",
-   "allDay": false,
-   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
-   "url": "https://londonwomenchess.org.uk/events",
-   "description": "",
-   "source": "London Women Chess Club – Social Chess",
-   "area": "Central",
-   "commute": 44
-  },
-  {
    "id": "64a79f4e27ae890e",
    "title": "LWCC Weekly Social Chess & Chat",
    "start": "2026-12-20T13:00:00+00:00",
@@ -38,19 +25,6 @@
    "source": "London Women Chess Club – Social Chess",
    "area": "Central",
    "commute": 47
-  },
-  {
-   "id": "ae1013321071bfdf",
-   "title": "Adult Beginners’ Session",
-   "start": "2026-12-28T18:00:00+00:00",
-   "end": "2026-12-28T19:30:00+00:00",
-   "allDay": false,
-   "location": "The MindSports Centre, 21-23 Dalling Road, London W6 0JD",
-   "url": "https://hammerchess.co.uk/event/adult-beginners-session-38/",
-   "description": "Games and coaching for adults who are relatively inexperienced at chess, looking to play others of a similar level over the board, and improve their chess. Suitable for adults new to chess, up to ~900 chess.com / lichess rapid/daily. If you don’t know how the pieces move, you’re very welcome – please do let our coach Jenny know in advance so we can make sure we can meet your needs.",
-   "source": "Hammersmith Chess Club – Adult Beginners",
-   "area": "West",
-   "commute": 24
   },
   {
    "id": "eebf4770e32c9f7f",
@@ -2434,6 +2408,21 @@
    "end": "2027-06-23T21:30:00+01:00",
    "allDay": false,
    "location": "Granary Square, King's Cross, London N1C 4BH",
+   "url": "https://www.fourcorner.club/",
+   "description": "Free and for all levels. Outdoor chess meetup.",
+   "source": "Four Corner Club",
+   "area": "Central",
+   "paused": true,
+   "pausedNote": "On winter break",
+   "commute": 47
+  },
+  {
+   "id": "58792568097f330a",
+   "title": "Four Corner Club – outdoor chess",
+   "start": "2027-06-26T12:00:00+01:00",
+   "end": "2027-06-26T15:30:00+01:00",
+   "allDay": false,
+   "location": "St John's Square, Clerkenwell, London EC1M 5RF",
    "url": "https://www.fourcorner.club/",
    "description": "Free and for all levels. Outdoor chess meetup.",
    "source": "Four Corner Club",
