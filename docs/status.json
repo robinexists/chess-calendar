@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:15+00:00",
+ "updated": "2026-12-29T13:30+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -52,10 +52,10 @@
   {
    "name": "ChessBox (Stratford)",
    "url": "https://www.designmynight.com/london/restaurants/stratford/streetfoodzzz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford",
-   "paused": false,
-   "ok": true,
-   "method": "designmynight",
-   "count": 26
+   "ok": false,
+   "error": "RuntimeError: couldn't find a day and time on the DesignMyNight page",
+   "count": 26,
+   "stale": true
   },
   {
    "name": "RNB Chess Club @ The Roxy",
@@ -71,7 +71,7 @@
    "paused": false,
    "ok": true,
    "method": "designmynight",
-   "count": 26
+   "count": 25
   }
  ]
 }
