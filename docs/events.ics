@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20261220T130000Z
 DTEND:20261220T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:64a79f4e27ae890e@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -15,24 +15,11 @@ LOCATION:Suzette Garden 5 Seaforth Place\, London\, SW1E\, England
 URL:https://londonwomenchess.org.uk/events
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Peckham Chess Club
-DTSTART:20261223T180000Z
-DTEND:20261223T230000Z
-DTSTAMP:20261229T133037Z
-UID:54675cab990e29bd@london-chess-calendar
-DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
- ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
- ham Chess Club — https://setspace.uk/event/peckham-chess-club/2026-12-23
- /
-LOCATION:SET Social\, 55a Nigel Road\, London\, SE15 4NP
-URL:https://setspace.uk/event/peckham-chess-club/2026-12-23/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20261229T180000Z
 DTEND:20261229T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f1ffb56ab88ca268@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -51,31 +38,10 @@ URL:https://www.designmynight.com/london/restaurants/stratford/streetfoodz
  zz/chessbox-weekly-chess-club-social-night-every-tuesday-stratford
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tuesday Night Chess Club
-DTSTART:20261229T193000Z
-DTEND:20261229T230000Z
-DTSTAMP:20261229T133037Z
-UID:9f6b31330ad0b295@london-chess-calendar
-DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
- a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
- ame show again? Come join our Tuesday Night Chess Club\, where the competi
- tion is friendly\, the laughs are plentiful\, and the blunders are celebra
- ted like heroic achievements. Hosted by the legendary Jake—chess wizard
- \, matchmaker\, and all‑round good egg—this is the perfect night out f
- or everyone from grandmasters to people who know the horsey one moves in a
- n L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pa
- ir you with players at your level (no merciless pro…\n\nSource: Duke of 
- Kent – Tuesday Night Chess (Ealing) — https://www.designmynight.com/lo
- ndon/pubs/ealing/duke-of-kent/tuesday-night-chess-club
-LOCATION:Duke Of Kent\, Scotch Common\, Ealing\, W13 8DL
-URL:https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-
- night-chess-club
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20261230T180000Z
 DTEND:20261230T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d76df53183409f2b@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -88,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270103T130000Z
 DTEND:20270103T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f790f97026f93202@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -100,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270104T190000Z
 DTEND:20270104T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f598df56a0907a7e@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -121,7 +87,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270105T180000Z
 DTEND:20270105T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f0ea510e3aab0caf@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -143,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270105T193000Z
 DTEND:20270105T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4a9c21644867125f@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -164,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270106T180000Z
 DTEND:20270106T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:38c946623bb3a26e@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -176,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Casual Chess Meetup
 DTSTART:20270110T120000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0a2e6afcf235e93a@london-chess-calendar
 DESCRIPTION:Source: London Chess Club (Eventbrite) — https://www.eventbr
  ite.co.uk/e/casual-chess-meetup-registration-1998134461964
@@ -189,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270110T130000Z
 DTEND:20270110T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:063238615b30df21@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -201,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270111T190000Z
 DTEND:20270111T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:45b2c79c3dcc1fb6@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -222,7 +188,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270112T180000Z
 DTEND:20270112T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:136e9649cdc78053@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -244,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270112T193000Z
 DTEND:20270112T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:aa12f5bfbdd8e5ec@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -265,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270113T180000Z
 DTEND:20270113T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:571a519759872570@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -278,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270117T130000Z
 DTEND:20270117T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:96fdf98067134de7@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -290,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270118T190000Z
 DTEND:20270118T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:45d693f66cbf29a7@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -311,7 +277,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270119T180000Z
 DTEND:20270119T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:cdbc694dbb548263@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -333,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:RNB Chess Club @ The Roxy
 DTSTART:20270119T190000Z
 DTEND:20270119T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:1ab362511f790f33@london-chess-calendar
 DESCRIPTION:Good music\, good vibes\, good moves. Join us on the last Tues
  day of every month at The Roxy\, Tottenham Court Road for a night of R&B\,
@@ -349,7 +315,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270119T193000Z
 DTEND:20270119T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4386c29fe796445a@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -370,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270120T180000Z
 DTEND:20270120T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d839193129ac6c9b@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -383,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270124T130000Z
 DTEND:20270124T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:af50183ef3887b97@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -395,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270125T190000Z
 DTEND:20270125T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:9b34cd9d470a5166@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -416,7 +382,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270126T180000Z
 DTEND:20270126T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:dcdd25b18c40ab68@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -438,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270126T193000Z
 DTEND:20270126T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:02ed9c60e51bd5f7@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -459,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270127T180000Z
 DTEND:20270127T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:db79cb430b12f330@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -472,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270131T130000Z
 DTEND:20270131T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:b7200efa6a5405e8@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -484,7 +450,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270201T190000Z
 DTEND:20270201T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:64ae3d6a4ed8ae40@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -505,7 +471,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270202T180000Z
 DTEND:20270202T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d8d05b9fe43bbedf@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -527,7 +493,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270202T193000Z
 DTEND:20270202T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:33b472877cdc7de7@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -548,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270203T180000Z
 DTEND:20270203T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:512774bd2852f9b7@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -561,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270207T130000Z
 DTEND:20270207T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:b072fe99497d6a64@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -573,7 +539,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270208T190000Z
 DTEND:20270208T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f0171c18d68c5257@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -594,7 +560,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270209T180000Z
 DTEND:20270209T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:065e66c42979cde4@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -616,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270209T193000Z
 DTEND:20270209T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:527800a87ddf90ba@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -637,7 +603,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270210T180000Z
 DTEND:20270210T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:88908558c351ea89@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -650,7 +616,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270214T130000Z
 DTEND:20270214T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:904c0e70e5cd5383@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -662,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270215T190000Z
 DTEND:20270215T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:43026257140e2633@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -683,7 +649,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270216T180000Z
 DTEND:20270216T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:71ef36c92a3eb596@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -705,7 +671,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270216T193000Z
 DTEND:20270216T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0969676f3b5eb30a@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -726,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270217T180000Z
 DTEND:20270217T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:567c028464aa9713@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -739,7 +705,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270221T130000Z
 DTEND:20270221T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:941987db34db4a74@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -751,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270222T190000Z
 DTEND:20270222T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0e20af5d6314fd01@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -772,7 +738,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270223T180000Z
 DTEND:20270223T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:958c5eec37c1ab08@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -794,7 +760,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270223T193000Z
 DTEND:20270223T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0a9645be866589f5@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -815,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270224T180000Z
 DTEND:20270224T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:8e40e9cf1922b4f2@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -828,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270228T130000Z
 DTEND:20270228T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0b8a4cd46cdd9b7d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -840,7 +806,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270301T190000Z
 DTEND:20270301T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:beb93ef34b29e7cf@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -861,7 +827,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270302T180000Z
 DTEND:20270302T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:02409a471a008853@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -883,7 +849,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270302T193000Z
 DTEND:20270302T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f3ca6e04b00e43d3@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -904,7 +870,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270303T180000Z
 DTEND:20270303T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:cee98bc37299957d@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -917,7 +883,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270307T130000Z
 DTEND:20270307T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:de1abacd221a4ba2@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -929,7 +895,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270308T190000Z
 DTEND:20270308T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d8e2b8dfbf1bcbe2@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -950,7 +916,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270309T180000Z
 DTEND:20270309T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:75ad1cfc9fd6bf78@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -972,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270309T193000Z
 DTEND:20270309T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4761508605b2a80c@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -993,7 +959,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270310T180000Z
 DTEND:20270310T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:107782e71604d6fd@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1006,7 +972,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270314T130000Z
 DTEND:20270314T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:1b58898207712c45@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1018,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270315T190000Z
 DTEND:20270315T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:6a25542237b0894a@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1039,7 +1005,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270316T180000Z
 DTEND:20270316T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:f116d054d8ec5cc7@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1061,7 +1027,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270316T193000Z
 DTEND:20270316T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:860254be4b90e8ad@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1082,7 +1048,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270317T180000Z
 DTEND:20270317T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:058c14ede6100e2c@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1095,7 +1061,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART:20270321T130000Z
 DTEND:20270321T170000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:35f9b853e390b3fe@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1107,7 +1073,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART:20270322T190000Z
 DTEND:20270322T220000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:132207ddf2790fea@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1128,7 +1094,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART:20270323T180000Z
 DTEND:20270323T233000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4811d06e2b647e1a@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1150,7 +1116,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART:20270323T193000Z
 DTEND:20270323T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:5f4f16649bf21e60@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1171,7 +1137,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART:20270324T180000Z
 DTEND:20270324T230000Z
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:889e70239aa0a964@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1184,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270328T130000
 DTEND;TZID="UTC+01:00":20270328T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:a1f197e16b4d1ed0@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1196,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270329T190000
 DTEND;TZID="UTC+01:00":20270329T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:24aedb8ede6b786b@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1217,7 +1183,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270330T180000
 DTEND;TZID="UTC+01:00":20270330T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:9ca8a74a73feb414@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1239,7 +1205,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270330T193000
 DTEND;TZID="UTC+01:00":20270330T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d5da6eaeb0bc0dd5@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1260,7 +1226,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270331T180000
 DTEND;TZID="UTC+01:00":20270331T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:d02dc8912ef3f307@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1273,7 +1239,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270404T130000
 DTEND;TZID="UTC+01:00":20270404T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:b9443d19a6324833@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1285,7 +1251,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270405T190000
 DTEND;TZID="UTC+01:00":20270405T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:611a967963114ea5@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1306,7 +1272,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270406T180000
 DTEND;TZID="UTC+01:00":20270406T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:85d7ba40c8a3187f@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1328,7 +1294,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270406T193000
 DTEND;TZID="UTC+01:00":20270406T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:6ee071aa69abec3a@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1349,7 +1315,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270407T180000
 DTEND;TZID="UTC+01:00":20270407T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:039c82febb782ddf@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1362,7 +1328,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270411T130000
 DTEND;TZID="UTC+01:00":20270411T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:c4cbf9b8eb06156d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1374,7 +1340,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270412T190000
 DTEND;TZID="UTC+01:00":20270412T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:57130587699b17ce@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1395,7 +1361,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270413T180000
 DTEND;TZID="UTC+01:00":20270413T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4211496345a2c6d6@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1417,7 +1383,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270413T193000
 DTEND;TZID="UTC+01:00":20270413T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:61a0d1891bd09f96@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1438,7 +1404,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270414T180000
 DTEND;TZID="UTC+01:00":20270414T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:fe318653f54f059a@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1451,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270418T130000
 DTEND;TZID="UTC+01:00":20270418T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:9194383d5629274b@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1463,7 +1429,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270419T190000
 DTEND;TZID="UTC+01:00":20270419T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:81c340f55a922ade@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1484,7 +1450,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270420T180000
 DTEND;TZID="UTC+01:00":20270420T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:8b664b3875bd8ead@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1506,7 +1472,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270420T193000
 DTEND;TZID="UTC+01:00":20270420T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:abb99741547ecbce@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1527,7 +1493,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270421T180000
 DTEND;TZID="UTC+01:00":20270421T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:1e443d4568be1b2c@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1540,7 +1506,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270425T130000
 DTEND;TZID="UTC+01:00":20270425T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:c82555734a783625@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1552,7 +1518,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270426T190000
 DTEND;TZID="UTC+01:00":20270426T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:90de7a831a611268@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1573,7 +1539,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270427T180000
 DTEND;TZID="UTC+01:00":20270427T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:aa8710b7d8a39a6c@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1595,7 +1561,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270427T193000
 DTEND;TZID="UTC+01:00":20270427T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:338ba4983c703b70@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1616,7 +1582,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270428T180000
 DTEND;TZID="UTC+01:00":20270428T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:7cd9376cd5ec19d0@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1629,7 +1595,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270502T130000
 DTEND;TZID="UTC+01:00":20270502T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:de818f14515a016d@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1641,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270503T190000
 DTEND;TZID="UTC+01:00":20270503T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:2d8eb6e905831535@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1662,7 +1628,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270504T180000
 DTEND;TZID="UTC+01:00":20270504T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:da3a1642ef0664f7@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1684,7 +1650,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270504T193000
 DTEND;TZID="UTC+01:00":20270504T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:8b380468ea20cd8f@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1705,7 +1671,7 @@ BEGIN:VEVENT
 SUMMARY:Peckham Chess Club
 DTSTART;TZID="UTC+01:00":20270505T180000
 DTEND;TZID="UTC+01:00":20270505T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:bf0e3a928e726d8e@london-chess-calendar
 DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
  ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
@@ -1718,7 +1684,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270509T130000
 DTEND;TZID="UTC+01:00":20270509T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:81b7e9d79a552428@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1730,7 +1696,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270510T190000
 DTEND;TZID="UTC+01:00":20270510T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:8ba07dac60e93953@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1751,7 +1717,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270511T180000
 DTEND;TZID="UTC+01:00":20270511T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:b88b598db367e0e4@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1773,7 +1739,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270511T193000
 DTEND;TZID="UTC+01:00":20270511T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:27bae7fe409f9855@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1791,10 +1757,23 @@ URL:https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-
  night-chess-club
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Peckham Chess Club
+DTSTART;TZID="UTC+01:00":20270512T180000
+DTEND;TZID="UTC+01:00":20270512T230000
+DTSTAMP:20261230T124944Z
+UID:be4bcae84040fcfd@london-chess-calendar
+DESCRIPTION:Free weekly chess sessions for all levels and abilities\, runn
+ ing every Wednesday from 6pm till late. \\n\n\nSource: SET Social – Peck
+ ham Chess Club — https://setspace.uk/event/peckham-chess-club/2027-05-12
+ /
+LOCATION:SET Social\, 55a Nigel Road\, London\, SE15 4NP
+URL:https://setspace.uk/event/peckham-chess-club/2027-05-12/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270516T130000
 DTEND;TZID="UTC+01:00":20270516T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:c381a5aefc4ad774@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1806,7 +1785,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270517T190000
 DTEND;TZID="UTC+01:00":20270517T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:93dda6056e6b68b5@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1827,7 +1806,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270518T180000
 DTEND;TZID="UTC+01:00":20270518T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:2c6ed6238d0b481f@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1849,7 +1828,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270518T193000
 DTEND;TZID="UTC+01:00":20270518T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:4f03af7589ba9374@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1870,7 +1849,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270523T130000
 DTEND;TZID="UTC+01:00":20270523T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:0f7a9f2b1b3d4045@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1882,7 +1861,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270524T190000
 DTEND;TZID="UTC+01:00":20270524T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:08ba6234480f49d9@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1903,7 +1882,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270525T180000
 DTEND;TZID="UTC+01:00":20270525T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:1f41e1f55afd452f@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -1925,7 +1904,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270525T193000
 DTEND;TZID="UTC+01:00":20270525T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:a2db58539023e764@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -1946,7 +1925,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270530T130000
 DTEND;TZID="UTC+01:00":20270530T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:085ae64db1c96ce0@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -1958,7 +1937,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270531T190000
 DTEND;TZID="UTC+01:00":20270531T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:2e4933196dffd718@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -1979,7 +1958,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270601T180000
 DTEND;TZID="UTC+01:00":20270601T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:6dc9d8618ff67a8d@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -2001,7 +1980,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270601T193000
 DTEND;TZID="UTC+01:00":20270601T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:49797404fe0a000f@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -2022,7 +2001,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270606T130000
 DTEND;TZID="UTC+01:00":20270606T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:85e666c99ada32af@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -2034,7 +2013,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270607T190000
 DTEND;TZID="UTC+01:00":20270607T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:2456cd342736c406@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -2055,7 +2034,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270608T180000
 DTEND;TZID="UTC+01:00":20270608T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:9380ec69aa8b2b1e@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -2077,7 +2056,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270608T193000
 DTEND;TZID="UTC+01:00":20270608T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:27c7695b909f70b0@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -2098,7 +2077,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270613T130000
 DTEND;TZID="UTC+01:00":20270613T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:9c607cc9e1ec85e3@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -2110,7 +2089,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270614T190000
 DTEND;TZID="UTC+01:00":20270614T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:860a47bab1421473@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -2131,7 +2110,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270615T180000
 DTEND;TZID="UTC+01:00":20270615T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:383f827f452eacf8@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -2153,7 +2132,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270615T193000
 DTEND;TZID="UTC+01:00":20270615T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:5b3bb6740251350f@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -2174,7 +2153,7 @@ BEGIN:VEVENT
 SUMMARY:LWCC Weekly Social Chess & Chat
 DTSTART;TZID="UTC+01:00":20270620T130000
 DTEND;TZID="UTC+01:00":20270620T170000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:100d8f6a7cd8f956@london-chess-calendar
 DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
  ondonwomenchess.org.uk/events
@@ -2186,7 +2165,7 @@ BEGIN:VEVENT
 SUMMARY:CHESS CLUB
 DTSTART;TZID="UTC+01:00":20270621T190000
 DTEND;TZID="UTC+01:00":20270621T220000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:499554fe77384bd7@london-chess-calendar
 DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
   seasoned strategist\, our Chess Club is the perfect place to learn\, play
@@ -2207,7 +2186,7 @@ SUMMARY:CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stra
  tford
 DTSTART;TZID="UTC+01:00":20270622T180000
 DTEND;TZID="UTC+01:00":20270622T233000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:20c3d1536dfb102f@london-chess-calendar
 DESCRIPTION:ChessBox - Weekly Chess Club in East London at Snoozebox Olymp
  ic Park. Looking for a chess club in East London? ChessBox at Snoozebox Ol
@@ -2229,7 +2208,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Night Chess Club
 DTSTART;TZID="UTC+01:00":20270622T193000
 DTEND;TZID="UTC+01:00":20270622T230000
-DTSTAMP:20261229T133037Z
+DTSTAMP:20261230T124944Z
 UID:e2bf5294a4572805@london-chess-calendar
 DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for 
  a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the s
@@ -2245,5 +2224,37 @@ DESCRIPTION:♟️ Your New Favourite Tuesday Night Obsession Looking for
 LOCATION:Duke Of Kent\, Scotch Common\, Ealing\, W13 8DL
 URL:https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-
  night-chess-club
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LWCC Weekly Social Chess & Chat
+DTSTART;TZID="UTC+01:00":20270627T130000
+DTEND;TZID="UTC+01:00":20270627T170000
+DTSTAMP:20261230T124944Z
+UID:82c76d273bd4d6e5@london-chess-calendar
+DESCRIPTION:Source: London Women Chess Club – Social Chess — https://l
+ ondonwomenchess.org.uk/events
+LOCATION:Pancras Square Library 5 Pancras Square\, London\, N1C 4AG\, Engl
+ and
+URL:https://londonwomenchess.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHESS CLUB
+DTSTART;TZID="UTC+01:00":20270628T190000
+DTEND;TZID="UTC+01:00":20270628T220000
+DTSTAMP:20261230T124944Z
+UID:a6994a2fc80e9b41@london-chess-calendar
+DESCRIPTION:Join Our Chess Club! Whether you’re a complete beginner or a
+  seasoned strategist\, our Chess Club is the perfect place to learn\, play
+  and improve your game. Expect: Friendly matches Tips\, tactics & coaching
+  A welcoming community of players Plenty of opportunities to learn and sha
+ rpen your skills Come sharpen your mind\, meet new people and enjoy the ti
+ meless game of chess in a relaxed and friendly atmosphere. All are welcome
+ ! Just bring your curiosity\, your competitive spirit and your love for th
+ e game. Checkmate never felt so social!\n\nSource: The Plough – Chess Cl
+ ub (Dulwich) — https://www.designmynight.com/london/pubs/dulwich/the-plo
+ ugh/chess-club
+LOCATION:The Plough\, 381\, Lordship Lane\, SE22 8JJ
+URL:https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-clu
+ b
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:30+00:00",
+ "updated": "2026-12-30T12:49+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -23,7 +23,7 @@
    "paused": false,
    "ok": true,
    "method": "ical",
-   "count": 26
+   "count": 27
   },
   {
    "name": "SET Social – Peckham Chess Club",
@@ -47,7 +47,7 @@
    "paused": false,
    "ok": true,
    "method": "designmynight",
-   "count": 26
+   "count": 25
   },
   {
    "name": "ChessBox (Stratford)",
@@ -71,7 +71,7 @@
    "paused": false,
    "ok": true,
    "method": "designmynight",
-   "count": 25
+   "count": 26
   }
  ]
 }

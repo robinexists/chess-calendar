@@ -27,19 +27,6 @@
    "commute": 47
   },
   {
-   "id": "54675cab990e29bd",
-   "title": "Peckham Chess Club",
-   "start": "2026-12-23T18:00:00+00:00",
-   "end": "2026-12-23T23:00:00+00:00",
-   "allDay": false,
-   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
-   "url": "https://setspace.uk/event/peckham-chess-club/2026-12-23/",
-   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
-   "source": "SET Social – Peckham Chess Club",
-   "area": "South",
-   "commute": 77
-  },
-  {
    "id": "f1ffb56ab88ca268",
    "title": "CHESSBOX - Weekly Chess Club & Social Night | Every Tuesday | Stratford",
    "start": "2026-12-29T18:00:00+00:00",
@@ -51,19 +38,6 @@
    "source": "ChessBox (Stratford)",
    "area": "East",
    "commute": 63
-  },
-  {
-   "id": "9f6b31330ad0b295",
-   "title": "Tuesday Night Chess Club",
-   "start": "2026-12-29T19:30:00+00:00",
-   "end": "2026-12-29T23:00:00+00:00",
-   "allDay": false,
-   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
-   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
-   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
-   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
-   "area": "West",
-   "commute": 46
   },
   {
    "id": "b5b890e25b52645d",
@@ -1912,6 +1886,19 @@
    "commute": 47
   },
   {
+   "id": "be4bcae84040fcfd",
+   "title": "Peckham Chess Club",
+   "start": "2027-05-12T18:00:00+01:00",
+   "end": "2027-05-12T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-05-12/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South",
+   "commute": 77
+  },
+  {
    "id": "32471a045307e61b",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-15T12:00:00+01:00",
@@ -2417,6 +2404,32 @@
    "paused": true,
    "pausedNote": "On winter break",
    "commute": 47
+  },
+  {
+   "id": "82c76d273bd4d6e5",
+   "title": "LWCC Weekly Social Chess & Chat",
+   "start": "2027-06-27T13:00:00+01:00",
+   "end": "2027-06-27T17:00:00+01:00",
+   "allDay": false,
+   "location": "Pancras Square Library 5 Pancras Square, London, N1C 4AG, England",
+   "url": "https://londonwomenchess.org.uk/events",
+   "description": "",
+   "source": "London Women Chess Club – Social Chess",
+   "area": "Central",
+   "commute": 44
+  },
+  {
+   "id": "a6994a2fc80e9b41",
+   "title": "CHESS CLUB",
+   "start": "2027-06-28T19:00:00+01:00",
+   "end": "2027-06-28T22:00:00+01:00",
+   "allDay": false,
+   "location": "The Plough, 381, Lordship Lane, SE22 8JJ",
+   "url": "https://www.designmynight.com/london/pubs/dulwich/the-plough/chess-club",
+   "description": "Join Our Chess Club! Whether you’re a complete beginner or a seasoned strategist, our Chess Club is the perfect place to learn, play and improve your game. Expect: Friendly matches Tips, tactics & coaching A welcoming community of players Plenty of opportunities to learn and sharpen your skills Come sharpen your mind, meet new people and enjoy the timeless game of chess in a relaxed and friendly atmosphere. All are welcome! Just bring your curiosity, your competitive spirit and your love for the game. Checkmate never felt so social!",
+   "source": "The Plough – Chess Club (Dulwich)",
+   "area": "South",
+   "commute": 83
   }
  ]
 }
