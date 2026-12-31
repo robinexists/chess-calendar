@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:49+00:00",
+ "updated": "2026-12-31T13:05+00:00",
  "sources": [
   {
    "name": "Four Corner Club",
@@ -7,7 +7,7 @@
    "paused": true,
    "ok": true,
    "method": "recurring",
-   "count": 52
+   "count": 51
   },
   {
    "name": "Hammersmith Chess Club – Adult Beginners",
@@ -47,7 +47,7 @@
    "paused": false,
    "ok": true,
    "method": "designmynight",
-   "count": 25
+   "count": 26
   },
   {
    "name": "ChessBox (Stratford)",

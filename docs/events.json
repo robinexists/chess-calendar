@@ -40,34 +40,6 @@
    "commute": 63
   },
   {
-   "id": "b5b890e25b52645d",
-   "title": "Four Corner Club – outdoor chess",
-   "start": "2026-12-30T18:00:00+00:00",
-   "end": "2026-12-30T21:30:00+00:00",
-   "allDay": false,
-   "location": "Granary Square, King's Cross, London N1C 4BH",
-   "url": "https://www.fourcorner.club/",
-   "description": "Free and for all levels. Outdoor chess meetup.",
-   "source": "Four Corner Club",
-   "area": "Central",
-   "paused": true,
-   "pausedNote": "On winter break",
-   "commute": 47
-  },
-  {
-   "id": "d76df53183409f2b",
-   "title": "Peckham Chess Club",
-   "start": "2026-12-30T18:00:00+00:00",
-   "end": "2026-12-30T23:00:00+00:00",
-   "allDay": false,
-   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
-   "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
-   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
-   "source": "SET Social – Peckham Chess Club",
-   "area": "South",
-   "commute": 77
-  },
-  {
    "id": "c586b2342760b876",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-02T12:00:00+00:00",
@@ -1981,6 +1953,19 @@
    "commute": 47
   },
   {
+   "id": "778604f7f9762b1f",
+   "title": "Peckham Chess Club",
+   "start": "2027-05-19T18:00:00+01:00",
+   "end": "2027-05-19T23:00:00+01:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2027-05-19/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South",
+   "commute": 77
+  },
+  {
    "id": "fe7a5871a7b41787",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-22T12:00:00+01:00",
@@ -2430,6 +2415,19 @@
    "source": "The Plough – Chess Club (Dulwich)",
    "area": "South",
    "commute": 83
+  },
+  {
+   "id": "af95a3065c96d532",
+   "title": "Tuesday Night Chess Club",
+   "start": "2027-06-29T19:30:00+01:00",
+   "end": "2027-06-29T23:00:00+01:00",
+   "allDay": false,
+   "location": "Duke Of Kent, Scotch Common, Ealing, W13 8DL",
+   "url": "https://www.designmynight.com/london/pubs/ealing/duke-of-kent/tuesday-night-chess-club",
+   "description": "♟️ Your New Favourite Tuesday Night Obsession Looking for a mid‑week hobby that isn’t doom‑scrolling or binge‑watching the same show again? Come join our Tuesday Night Chess Club, where the competition is friendly, the laughs are plentiful, and the blunders are celebrated like heroic achievements. Hosted by the legendary Jake—chess wizard, matchmaker, and all‑round good egg—this is the perfect night out for everyone from grandmasters to people who know the horsey one moves in an L‑shape. 👨🏫 Jake: Your Charming Guide to Checkmate Jake will: Pair you with players at your level (no merciless pro…",
+   "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
+   "area": "West",
+   "commute": 46
   }
  ]
 }
