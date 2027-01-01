@@ -40,6 +40,19 @@
    "commute": 63
   },
   {
+   "id": "d76df53183409f2b",
+   "title": "Peckham Chess Club",
+   "start": "2026-12-30T18:00:00+00:00",
+   "end": "2026-12-30T23:00:00+00:00",
+   "allDay": false,
+   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
+   "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
+   "source": "SET Social – Peckham Chess Club",
+   "area": "South",
+   "commute": 77
+  },
+  {
    "id": "c586b2342760b876",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-01-02T12:00:00+00:00",
@@ -1953,19 +1966,6 @@
    "commute": 47
   },
   {
-   "id": "778604f7f9762b1f",
-   "title": "Peckham Chess Club",
-   "start": "2027-05-19T18:00:00+01:00",
-   "end": "2027-05-19T23:00:00+01:00",
-   "allDay": false,
-   "location": "SET Social, 55a Nigel Road, London, SE15 4NP",
-   "url": "https://setspace.uk/event/peckham-chess-club/2027-05-19/",
-   "description": "Free weekly chess sessions for all levels and abilities, running every Wednesday from 6pm till late. \\n",
-   "source": "SET Social – Peckham Chess Club",
-   "area": "South",
-   "commute": 77
-  },
-  {
    "id": "fe7a5871a7b41787",
    "title": "Four Corner Club – outdoor chess",
    "start": "2027-05-22T12:00:00+01:00",
@@ -2428,6 +2428,21 @@
    "source": "Duke of Kent – Tuesday Night Chess (Ealing)",
    "area": "West",
    "commute": 46
+  },
+  {
+   "id": "f6f7b8bef5aadf4c",
+   "title": "Four Corner Club – outdoor chess",
+   "start": "2027-06-30T18:00:00+01:00",
+   "end": "2027-06-30T21:30:00+01:00",
+   "allDay": false,
+   "location": "Granary Square, King's Cross, London N1C 4BH",
+   "url": "https://www.fourcorner.club/",
+   "description": "Free and for all levels. Outdoor chess meetup.",
+   "source": "Four Corner Club",
+   "area": "Central",
+   "paused": true,
+   "pausedNote": "On winter break",
+   "commute": 47
   }
  ]
 }
